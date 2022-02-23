@@ -931,7 +931,7 @@ a.back-btn {
   .parallax {
     grid-template-columns: 50% 50%;
   }
-  .selfImage {
+  .selfImage {  background-position: center;
     height: 100vh;
     margin: auto;
     width: 50vw;
