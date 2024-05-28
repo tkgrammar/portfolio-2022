@@ -5,743 +5,12 @@
 <title>Tanner Grammar- Projects</title>
 <meta name="viewport" content="initial-scale=1.0, width=device-width" />
 <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
-<link rel="stylesheet" type="text/css" href="/css/global.css">
+<link rel="stylesheet" type="text/css" href="css/global.css">
 <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-<script src="https://kit.fontawesome.com/c18752973f.js" crossorigin="anonymous"></script><!doctype html>
+<script src="https://kit.fontawesome.com/c18752973f.js" crossorigin="anonymous"></script>
 </head>
 <body>
 <!-- NAVIGATION -->
-<div class="main-nav"  data-aos="fade-up" data-aos-delay="1200"> <img src="tgrammar.bitbucket.io/images/Logo-dark.png" alt="Main Logo" id="nav-logo" onclick="navToggle(this)">
-  <div id="nav-container">
-    <ul id="nav">
-      <li class="project-link"><a href="#projects-area">Portfolio</a></li>
-      <li class="about-link"><a href="#about-area">About</a></li>
-      <li class="contact-link"><a href="#resume-area">Resume</a></li>
-      <li class="shop-link"><a href="https://www.redbubble.com/people/TGrammar/shop" target="_blank">Shop</a></li>
-    </ul>
-  </div>
-</div>
-<!--------------> 
-<!-- SITE LANDING  -->
-<div class="parallax">
-  <div class="selfImage"></div>
-  <div class="landing">
-    <div class="hello" data-aos="zoom-out-up" data-aos-delay="400">
-      <div class="word-wrap"> <img class="hello-color" src="tgrammar.bitbucket.io/images/Hello.png" alt="Hello!">
-        <p>I'm Tanner and I</p>
-        <div class="inset-container">
-          <div class="rotate-container">
-            <div class="rotate-title">
-              <p>Create.</p>
-              <p>Game.</p>
-              <p>Travel.</p>
-              <p>Design.</p>
-              <p>Develop.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-      <a class="enter-btn" href="#projects-area" tabindex="1" title="site entry"></a> </div>
-  </div>
-</div>
-<!--------------> 
-<!-- PROJECTS  -->
-<div id="projects-area">
-  <h2>Portfolio</h2>
-  <div class="project-container">
-    <div class="project-filter">
-      <h3 onClick="displayFilter()">Filter</h3>
-      <div id="filter">
-        <ul>
-          <li>
-            <label for="check1">
-              <input type="checkbox" id="check1" name="check1" value="branding">
-              Branding &amp; Logos</label>
-          </li>
-          <li>
-            <label for="check2">
-              <input type="checkbox" id="check2" name="check2" value="web-design">
-              Web Design &amp; Development</label>
-          </li>
-          <li>
-            <label for="check3">
-              <input type="checkbox" id="check3" name="check3" value="posters">
-              Posters &amp; Prints</label>
-          </li>
-          <li>
-            <label for="check4">
-              <input type="checkbox" id="check4" name="check4" value="social-media">
-              Social Media</label>
-          </li>
-          <li>
-            <label for="check5">
-              <input type="checkbox" id="check5" name="check5" value="packaging">
-              Packaging</label>
-          </li>
-          <li>
-            <label for="check6">
-              <input type="checkbox" id="check6" name="check6" value="apparel">
-              Apparel</label>
-          </li>
-          <li>
-            <label for="check7">
-              <input type="checkbox" id="check7" name="check7" value="photography">
-              Photography</label>
-          </li>
-          <li>
-            <label for="check8">
-              <input type="checkbox" id="check8" name="check8" value="multimedia">
-              Other Media</label>
-          </li>
-        </ul>
-      </div>
-    </div>
-    <div class="project-grid-area">
-      <ul class="project-grid">
-        <li data-aos="flip-left" data-aos-delay="300" class="project multimedia"><a href="#ab" name="ab"> <img class="card-img" src="tgrammar.bitbucket.io/images/Projects/Project Tiles/ab_full.png" alt=""/>
-          <div class="card-bg card-1"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding photography social-media multimedia posters web-design"><a href="#vantage-west" name="vantage-west"><img class="card-img" src="tgrammar.bitbucket.io/images/Projects/Project Tiles/vantage-west_white.png" alt="">
-          <div class="card-bg card-2"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project posters"><a href="#wpa" name="wpa"><img class="card-img" src="tgrammar.bitbucket.io/images/Projects/Project Tiles/deer_full.png" alt="">
-          <div class="card-bg card-3"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project web-design"><a href="#pima" name="pima"><img class="card-img" src="tgrammar.bitbucket.io/images/Projects/Project Tiles/pima-full_white.png" alt="">
-          <div class="card-bg card-4"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding"><a href="#simpocracy" name="simpocracy"><img class="card-img" src="tgrammar.bitbucket.io/images/Projects/Project Tiles/simpocracy.png" alt="">
-          <div class="card-bg card-5"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project social-media branding photography apparel"><a href="#amcampus" name="amcampus"><img class="card-img" src="tgrammar.bitbucket.io/images/Projects/Project Tiles/acc_white.png" alt="">
-          <div class="card-bg card-6"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project posters"><a href="#starwars" name="starwars"><img class="card-img" src="tgrammar.bitbucket.io/images/Projects/Project Tiles/wars1_full.png" alt="">
-          <div class="card-bg card-7"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding web-design"><a href="#own" name="own"><img class="card-img" src="tgrammar.bitbucket.io/images/Projects/Project Tiles/own_full.png" alt="">
-          <div class="card-bg card-8"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding apparel"><a href="#odyssey" name="odyssey"><img class="card-img" src="tgrammar.bitbucket.io/images/Projects/Project Tiles/odyssey_white.png" alt="">
-          <div class="card-bg card-9"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding"><a href="#dotucson" name="dotucson"><img class="card-img" src="tgrammar.bitbucket.io/images/Projects/Project Tiles/do_full.png" alt="">
-          <div class="card-bg card-10"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding"><a href="#project520" name="project520"><img class="card-img" src="tgrammar.bitbucket.io/images/Projects/Project Tiles/520_white.png" alt="">
-          <div class="card-bg card-11"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project packaging"><a href="#gentleman" name="gentleman"><img class="card-img" src="tgrammar.bitbucket.io/images/Projects/Project Tiles/gentleman_white.png" alt="">
-          <div class="card-bg card-12"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project posters"><a href="#lowpoly1" name="lowpoly1"><img class="card-img"  src="tgrammar.bitbucket.io/images/Projects/Project Tiles/opie_full.png" alt="">
-          <div class="card-bg card-13"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project posters multimedia"><a href="#casas" name="casas"><img class="card-img" src="tgrammar.bitbucket.io/images/Projects/Project Tiles/casas_full.png" alt="">
-          <div class="card-bg card-14"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project web-design"><a href="#bpn" name="bpn"><img class="card-img" src="tgrammar.bitbucket.io/images/Projects/Project Tiles/bpn_full.png" alt="">
-          <div class="card-bg card-15"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding"><a href="#wiseguy" name="wiseguy"><img class="card-img" src="tgrammar.bitbucket.io/images/Projects/Project Tiles/wiseguy_white.png" alt="">
-          <div class="card-bg card-16"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding"><a href="#IA-logo" name="IA-logo"><img class="card-img" src="tgrammar.bitbucket.io/images/Projects/Project Tiles/IA_white.png" alt="">
-          <div class="card-bg card-17"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project packaging"><a href="#aki" name="aki"><img class="card-img" src="tgrammar.bitbucket.io/images/Projects/Project Tiles/aki_full.png" alt="">
-          <div class="card-bg card-18"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding"><a href="#airwave" name="airwave"><img class="card-img" src="tgrammar.bitbucket.io/images/Projects/Project Tiles/airwave_white.png" alt="">
-          <div class="card-bg card-19"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project posters"><a href="#great-wave" name="great-wave"><img class="card-img" src="tgrammar.bitbucket.io/images/Projects/Project Tiles/great-wave_full.png" alt="">
-          <div class="card-bg card-20"></div>
-          </a></li>
-      </ul>
-    </div>
-  </div>
-</div>
-<div id="project-highlight-area">
-  <div id="ab" class="project-highlight">
-    <h2>Antonio Brown Podcast</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Cover Design</li>
-          <li>Typography</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>Commissioned by Antonio Brown, Wide Receiver for the Tampa Bay Buccaneers. The cover was created to gain attraction to the podcast on all streaming platforms with a fresh modern look setting it apart from other podcasts and create serious engagement and attraction. Antonio Brown and producer, DJ Legato are illustrated in a minimal WPA type style that works with just the shadows cast across there face. The 'BOOMIN' typeface is custom type that gives a quick and aggressive movement look to it.</p>
-        </div>
-      </div>
-    </div>
-    <div class="project-highlight-img"> <img src="tgrammar.bitbucket.io/images/Projects/Boomin Podcast/Boomin-Podcast-Cover.jpeg" alt="A Screenshot of Antonio Brown's Boomin Experience Podcast Cover" width="100%"></div>
-    <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
-  <div id="vantage-west" class="project-highlight">
-    <h2>Vantage West Credit Union</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Brand Identity</li>
-          <li>Creative Strategy</li>
-          <li>Design Material Creation</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>For two years, I spent my career as an in-house Multimedia Designer &amp; Creative Lead for Vantage West Credit Union.</p>
-          <p>As a part of my position, I created a multitude of different marketing materials including murals, print materials, and basic motion graphics. I was responsible for the <strong>Creative and Marketing Strategy</strong> as the <strong>Premier Lead Sponsor of Dusk Music Festival</strong> and the creative direction of the Super Saver Program, a child savings program redesign.</p>
-          <p>The visuals here are only a select few examples of the work I produced and directed in my time including recent mural installations (designed and commisoned by me in Vantage West's corporate building and North Stapley Branch), advertising motion graphics and marketing materials.</p>
-        </div>
-      </div>
-    </div>
-    <img src="tgrammar.bitbucket.io/images/Projects/Vantage West/" alt="" style="width: 100%; margin: 30px auto 0;">
-    <div class="project-highlight-img"> <img src="tgrammar.bitbucket.io/images/Projects/Vantage West/" alt="A Screenshot of Antonio Brown's Boomin Experience Podcast Cover" width="100%"> </div>
-    <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
-  <div id="wpa" class="project-highlight">
-    <h2>WPA Prints</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Poster Design</li>
-          <li>Print Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>Sudden inspiration sparked me to create these WPA style prints for my own enjoyment and peace. Once seen from others, I launched to my store and they are without a doubt my top seller.</p>
-          <p>Separated into multiple series of magestic wildlife, cities that I've called home and inspring landscapes, I created illustrated outlines and customized to my liking. I selected complementary natural color pallettes and fonts where appropriate. I hope in the future to launch these within a department store and am currently looking for a sponsor to do so.</p>
-        </div>
-      </div>
-      <div class="wpa-container">
-        <h4>Wildlife Series</h4>
-        <div class="three-column-container"><img src="tgrammar.bitbucket.io/images/Projects/Nature/Bear.jpg" alt="WPA Styler image of Austin, Texas"> <img src="tgrammar.bitbucket.io/images/Projects/Nature/Deer.jpg" alt=""> <img src="tgrammar.bitbucket.io/images/Projects/Nature/wolf.jpg" alt=""> </div>
-        <h4>'Home' Series</h4>
-        <div class="four-column-container"> <img src="tgrammar.bitbucket.io/images/Projects/Home/Austin.jpg" alt="WPA Style image of Austin, Texas"> <img src="tgrammar.bitbucket.io/images/Projects/Home/Flagstaff.jpg" alt=""> <img src="tgrammar.bitbucket.io/images/Projects/Home/Oro-Valley.jpg" alt=""><img src="tgrammar.bitbucket.io/images/Projects/Home/Everest.png" alt=""> </div>
-        <h4>Swim, Bike, Run Series</h4>
-        <div class="three-column-container"><img src="tgrammar.bitbucket.io/images/Projects/Swim Bike Run/Swim.jpg" alt="WPA Styler image of Austin, Texas"> <img src="tgrammar.bitbucket.io/images/Projects/Swim Bike Run/Bike.jpg" alt=""> <img src="tgrammar.bitbucket.io/images/Projects/Swim Bike Run/Run.jpg" alt=""> </div>
-      </div>
-    </div>
-  </div>
-  <div id="pima" class="project-highlight">
-    <h2>Pima Community College</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Brand Identity</li>
-          <li>Web Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <p>The past two years of my career, I have been with Pima Community College as an In-house Senior Web Designer.</p>
-        <p>I started by helping create a templating system for PimaOnline courses to allow instructors to select a variety of online course web designs to best fit their content. I was responsible for the overall design including front-end development. I then moved to Pima's web team doing large improvements to the <a href="https://www.pima.edu" target="_blank">Pima website</a>.</p>
-        <p>I have since fully designed and developed a <a href="https://www.pima.edu/faculty" target="_blank">Web Brand Guide</a>, a <a href="https://www.pima.edu/academics-programs/pimaonline/time-management.html" target="_blank">Time Management Calculator</a>, and many design improvements, icons and design guidance.</p>
-      </div>
-    </div>
-    <div class="project-highlight-img"> <img src="tgrammar.bitbucket.io/images/Projects/Boomin Podcast/Boomin-Podcast-Cover.jpeg" alt="A Screenshot of Antonio Brown's Boomin Experience Podcast Cover" width="100%"></div>
-    <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
-  <div id="simpocracy" class="project-highlight">
-    <h2>Simpocracy</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Brand Identity</li>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>Originally starting from a podcast, Simpocracy's goal was looking to grow into a serious company to help create an easier way to understand the political world, educate americans about world and national politics and providing a bias-free news source. The project given was to build the company's brand identity including a logo creation to reflect the company's modern &amp; simplistic intentions and direction.</p>
-          <p>With their brand identity, they're goals were to seem sleek, confident and simplistic. Additionally, Simpocracy requested to continue the use a phoenix form the podcast cover as their mascot/brand to show that they 'rise above the noise' of bias in media and throughout the political world just as a phoenix rises from the ashes. This final mark uses negative space to create the phoenix and matches the slogan with the motion of the wing creating the viewer to rise up with it.</p>
-          <p>A color palette was created to accompany the mark. The use of purple, was a mix between republican red and democratic blue to continue the "unbias view" and we accompanied it with other bold colors, such as the gold, to represent strength.</p>
-          <p>The brand's typeface, Campton matches the overall simplicity of the company. It is a strong and clean san-serif that ties the brand together and gives a confidence to the company.</p>
-          <p>To accompany the brand identity, A set of icons and an 'un-bias' verification logo was also created to use on different stories that are primarily politically central.</p>
-        </div>
-      </div>
-    </div>
-    <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
-  <div id="amcampus" class="project-highlight">
-    <h2>American Campus Communities</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Brand Identity</li>
-          <li>Social Media Strategy</li>
-          <li>Design Material Creation</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>My time as an in-house designer at American Campus Communities was met with many exciting projects.</p>
-          <h4>Snapchat Filters</h4>
-          <p>When Snapchat introduced filters for the public, I immediately jumped on the idea. ACC was falling short in their social media presence and knowing the usage of snapchat in the college environment, I knew that the next step for us was to create filters for students to use at events and around the communities.</p>
-          <p>Part of the ACC brand is consistency through all of our markets and finding a way to brand our communities together within a market. With that in mind, I created a few templates for communities to use in single are joint market settings. I also created these filters with consistency between them in mind but also giving a little bit of creative freedom to call out different events or call outs.Our filters virtually cost us next to nothing and saw millions of views.</p>
-          <h4>Photography</h4>
-          <p>This is a short sample of some of the photography I have taken for multiple companies including Vantage West Credit Union and American Campus Communities. American Campus' internal social media catalogue is available for 200+ communities to use the photos on their Social Media pages to advertise for events, post about holidays, and much more.</p>
-          <h4>T-Shirt Designs</h4>
-			<p>One of my favorite things is custom T-shirt designs. We would make shirts for our communities that are somehow involved with the school, location or community but also make them exciting and enticing for students to pick up and wear around campus. Here are a few examples of some design I have recently created.</p>
-        </div>
-      </div>
-      <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
-  </div>
-  <div id="starwars" class="project-highlight">
-    <h2>The Wars Prints</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Print Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-          <p>My love for "the wars in the stars" inspired me to create some fun WPA style landscapes of my favorite movies (1, 2 &amp; 3 don't count - everyone knows that).</p><p>In each print, I tried to find a scene of the movie that really resonated with the overall storyline of the film. Much like my other WPA style prints, I only highlighted important features of each scene. </p>
-      </div>
-		<div class="wpa-container">
-			<h4>Swim, Bike, Run Series</h4>
-        <div class="two-column-container"><img src="tgrammar.bitbucket.io/images/Projects/Star Wars/New-Hope.jpg" alt=""> <img src="tgrammar.bitbucket.io/images/Projects/Star Wars/Empire-Strikes-Back.jpg" alt=""> <img src="tgrammar.bitbucket.io/images/Projects/Star Wars/Empire-Strikes.jpg" alt=""> <img src="tgrammar.bitbucket.io/images/Projects/Star Wars/Force-Awakens.jpg" alt=""></div>
-		</div>
-    </div>
-  </div>
-  <div id="own" class="project-highlight">
-    <h2>Our Worth Network</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Creative Strategy</li>
-          <li>Web Design</li>
-          <li>Brand Identity</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>Among the many stresses of the pandemic, we saw millions lose their jobs. With that many were on the look out for new work quickly. Our Worth Network, OWN, is a local start up attempting to find an opportunity to assist those looking for temporary or permanent "gigs" and vice versa. I was contracted out to help their team come up with a brand identity and web presence that would be sent to developers. *Since Employment Opportunities have been on the rise, OWN has since been on a hiatus.*</p>
-        </div>
-      </div>
-    </div>
-    <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
-  <div id="odyssey" class="project-highlight">
-    <h2>Odyssey Limited Wear</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Business Development</li>
-          <li>Creative Development</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-
-          <p>Odyssey Limited is a personal project I have been developing, looking to go live at the end of 2022. An apparel and community project, the goal is to give comfortable and trendy apparel to the public while giving back to areas that need most. Every item of apparel will have a portion of its proceeds donated to natural and wildlife charities.</p>
-      </div>
-    </div>
-  </div>
-  <div id="project520" class="project-highlight">
-    <h2>Project 520 Dance Studio</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>I was approached by the owner of this dance studio to help them come up with a distinguishable mark for their new up and coming small business. I wanted to provide something that was modern and clean and something that stood out from other dance studios. Most studios you see use a dancer in their logo but i felt that was too spot on and wanted something that expressed dance and movement. The flow of the numbers and the connection of the 2 to the 0 was inspired by just that.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="dotucson" class="project-highlight">
-    <h2>Do Tucson</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-			<li>Web Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>DoTucson is a web location to satisfy all your curiosities about what is going on in the city, local restaurants, hotels, and events as well as where to permanently stay if you are looking for a permanent stay.</p><p>I was approached by the client to develop their overall brand identity and UX/UI design to hand over to a developer.</p><p>After design of this mark and site, I was brought on to help as a freelance creative strategist and director as a larger design paradigm assisting with the design and development direction from an external design firm.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="gentleman" class="project-highlight">
-    <h2>The Gentleman's Collection</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>This Package is a mock up for a possible new underwear branding idea. The overall idea is to take the embarrassment out of buying underwear by creating a bold and discrete packaging, yet still building confidence in buying the underwear creating assurance in the customer that this is the right product to buy. This was a school project with the direction to redesign a product you can find in stores.</p><p>The overall design of the product was simple. I wanted to create a package that wasn't like the basic packaging for mens underwear but not to crazy to take away from the functionality. I decided the best way to do this was make a nice stiff packaging unlike most underwear packaging and insert a external cover flap that would easily give the "discreteness" wanted and also allow for more space to give information. I also decided to go with a very clean bold design that didn't distract the customer from the purpose of the product and also give them a feel that they were buying a higher quality product.</p><p>The idea started small. My main goal was to make buying underwear less embarrassing so I new the easy way to do that was to hide the underwear and also get rid of the male models on the front. I also found that guys don’t want to buy underwear that is colorful, usually. So taking away a lot of the color would be the next step.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="lowpoly1" class="project-highlight">
-    <h2>Low Poly Profiles and Prints</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>A passion of mine has been Low Poly Images and I have been contracted on multiple occasions to create some Profiles in the low poly style. Below is a few versions of these commisions.</p></div>       <div class="lowpoly-container">
-        <h4>Black and White Series</h4><div class="two-col">
-			<p>I go very minimal with the background and and it plays really well with the over all low poly look. The grayscale was something I really enjoyed working on and I believe added more to the low ploy effect of each piece. The single color triangle on each defines each character and adds feeling and moods to each piece. I also decided to take the low poly a step further and add "breaking" into each piece but I was very strategic on placement and how I wanted it to look. For instance Health Ledger's Joker had a lot of sporadic pieces flying out from his head. Its subtle but adds a lot more to each character and piece.</p></div>
-        <div class="series-container"> <img src="#" alt=""> <img src="#" alt=""> <img src="#" alt=""> </div>
-		  <h4>FoodMix Series</h4><p>Commissioned for a food marketing company called FoodMix as a part of a marketing campaign. Similar to the above, they enjoyed the broken look but wanted all color portraits</p>
-        <div class="series-container"> <img src="#" alt=""> <img src="#" alt=""> <img src="#" alt=""> </div>
-        <h4>Family Series</h4>
-        <div class="series-container"><p>This final series is a sample of where i started, without the fractured look for a personal project.</p> <img src="#" alt=""> <img src="#" alt=""> <img src="#" alt=""> </div>
-      </div>
-      </div>
-    </div>
-  </div>
-  <div id="casas" class="project-highlight">
-    <h2>Casas Church</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Print Design</li>
-		  <li>Media Design</li>
-		  <li>Large Format</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-          <p>I have had the opportunity to create a few designs for Casas Church on a large scale. With some branding updates, the Church needed some Large Format Designs created for their campus and also some video and media created for a largely advertised series held.</p><p> This is a collection of a few of the multimedia desigsn I've created for them.</p>
-      </div>
-    </div>
-  </div>
-  <div id="bpn" class="project-highlight">
-    <h2>BPN Supplements</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Web Graphic Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>Bare Performance Nutrition was looking for a new look to their outdated banners to grab more attraction and really come off the page. Their previous banners included an image of someone using the product but nothing about the product or what the product was and really made you have to look at what kind of product it was advertising. After looking at what other nutrition companies were doing and evaluating their products, I took their banners to the next level and made their products front and center. The information is clear and concise and helps the potential customer know what the product is and brings interest to find out more. </p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="wiseguy" class="project-highlight">
-    <h2>JT Wiseguy Media Group</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>This is a mark creation for a very talented videographer and photographer. The client wanted a lot of things to go into the design and I did my best to accommodate everything I could. It needed to have an edgy side for his fitness and musical side of his portfolio but also something a bit more light hearted for some landscape work and other ventures. He wanted a representation of a camera lens and flare in his logo which I used to wrap the main mark. The Final mark shows all the elements the client wanted.</p><p>It included a JT and a hidden W, which seconds as a mountain range; The camera lens which really attaches well to the JT Mark and even the W/Mountains with the camera flare looking like a sun/moon; as well as the edgy but light hearted overall feel. If you enjoyed the images more than the logo <i>(which I kind of hope you didn't)</i> you should check out some more of his stuff on Instagram <a href="www.instagram.com/jtwiseguy" target="_blank">@jtwiseguy</a>.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="IA-logo" class="project-highlight">
-    <h2>IA Logo</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-          <p>I was contracted to created a mark for a small fitness clothing company and gym with the initials "IA", however after creation of the mark, communication unknowingly stopped and we never reconnected on the brand needs so this mark goes unused. However, I found it - and the client found it - strong and bold. It's versatile and edgy with a clean and modern approach.</p>
-      </div>
-    </div>
-  </div>
-  <div id="aki" class="project-highlight">
-    <h2>Aki Tea Packaging</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Package Design</li>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>Aki, meaning Autumn, is a faux Tea company and this was a package created for the tea brand. This was a school project with the direction to create a new food or beverage package that would appeal to consumers, be functional on shelves but also be something new and stand out from generic packaging.</p>
-          <p>The tea package opens in an accordion style and has individual packets to grab and go. The triangle style fresh and modern style package is stackable for storing easily. It gives off a feeling of origami, tying into the Japanese style.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="airwave" class="project-highlight">
-    <h2>Airwave Technologies</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-
-          <p>Airwave Technologies was a small business created to capture coast side drone footage of wind and wave surfers. I was contracted to created a mark, however shortly after creation, they pivoted with their small business into real estate drone footage so this mark goes unused and is for sale.</p>
-
-      </div>
-    </div>
-  </div>
-  <div id="great-wave" class="project-highlight">
-    <h2>The Great Wave Print</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Poster Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-      
-          <p>A personal love of mine is the "Great Wave of Kanagawa" by Hokusai. So much so that I've tattooed it on my body. I decided to illustrate it myself and create a version like it to be printed as a poster to display and this was the outcome.</p>
-       
-      </div>
-    </div>
-  </div>
-</div>
-<!--------------> 
-<!-- ABOUT  -->
-<div id="about-area">
-  <h2>About</h2>
-  <div id="about-container">
-    <div class="short-bio" data-aos="fade-up" data-aos-delay="300">
-      <h3>World Traveler, Football Fanatic <span class="script">&amp;</span> <br>
-        lover of all things food related.</h3>
-      <p>For more than 8 and a half years, I have been a creative in multiple design fields. Starting my career as a Graphic Designer turned Multimedia Designer, to now <strong>Web/Visual Designer</strong> and <strong>Creative Lead</strong>.</p>
-      <p>In my free time, I volunteer as a Tech Director &amp; Creative Strategist, enjoy playing guitar, video games and watching my Las Vegas Raiders or the newest Netflix series.</p>
-      <p>I spent most of my childhood overseas in Germany, Saudi Arabia and Australia, and moved to the United States living in Arizona and Texas. I always enjoy traveling to new and exciting places <em>&#40;as I'm constantly in search of the best tacos&#41;</em>.</p>
-      <p>A jack of all trades, I'm an eclectic personality with all kinds of interests and creativity. With skills in both basic <strong>front-end web development</strong>, <strong>creative project management</strong> and <strong>many design areas</strong>, I have the skill set to take <i>any area</i> to the next level.</p>
-      <p class="emphasis">Let's build something great together!</p>
-      <div class="about-contact">
-        <ul class="social-nav">
-          <li class="phone-link"><a href="tel:520-665-1085"><img src="tgrammar.bitbucket.io/images/phone.png" alt="Phone Icon - Press to call"></a></li>
-          <li class="mail-link"><a href="mailto:Tanner@TannerGrammar.com" target="_blank"><img src="tgrammar.bitbucket.io/images/mail.png" alt="Email Icon -Press to mail"></a></li>
-          <li class="li-link"><a href="https://www.linkedin.com/in/tgrammar/" target="_blank"><img src="tgrammar.bitbucket.io/images/Social/li-2.png" alt="LinkedIn Icon"></a></li>
-          <li class="ig-link"><a href="https://www.instagram.com/tg_design/" target="_blank"><img src="tgrammar.bitbucket.io/images/Social/ig-2.png" alt="Instagram Icon"></a></li>
-          <li class="fb-link"><a href="https://www.facebook.com/tgrammar" target="_blank"><img src="tgrammar.bitbucket.io/images/Social/fb-2.png" alt="Facebook Icon"></a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="self-image" data-aos="fade-up" data-aos-delay="300"></div>
-  </div>
-</div>
-<!--------------> 
-<!-- RESUME -->
-<div id="resume-area">
-  <h2>Resume</h2>
-  <div id="resume-container">
-    <div class="exp-title" data-aos="fade-up" data-aos-delay="300">
-      <h3 class="text-box">Experience</h3>
-    </div>
-    <div class="exp-content">
-      <div class="header-container" data-aos="fade-up" data-aos-delay="400">
-        <h4 class="title">Senior Web Designer</h4>
-        <h5 class="location">Pima Community College</h5>
-        <h5 class="dates">December 2019 - Present</h5>
-      </div>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Provide technical assistance, visual leadership, and coding support ensuring quality end products.</li>
-        <li>Perform HTML/CSS and image updates to external and internal websites</li>
-        <li>Designed, coded and developed web pages for complex online courses using HTML/CSS, as well as basic JS/JQuery functions for interactivity and version control with GIT and BitBucket.</li>
-        <li>Development of webpage template library and control a custom built templating system for use across all courses throughout the college to develop consistency and ease of use.</li>
-        <li>Research, conceptualize, design and test new and engaging enhancements to websites on a consistent basis</li>
-      </ul>
-      <div class="header-container" data-aos="fade-up" data-aos-delay="400">
-        <h4 class="title">Multimedia Designer</h4>
-        <h5 class="location">Vantage West Credit Union</h5>
-        <h5 class="dates">May 2018 - December 2019</h5>
-      </div>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Design a variety of materials for both internal and external marketing needs including but not limited to print materials (newsletters, posters, direct mailers, etc.) web &amp; email graphics, animations, photography, and ad hoc media requests.</li>
-        <li>Provide creative direction into the development of marketing assets and campaigns</li>
-        <li>Hold contracts and interface with outside vendors including but not limited to print, marketing agencies and sign contractors.</li>
-        <li>Provide graphic and basic HTML/CSS coding assistance to team members for the development of marketing emails, web pages and social media.</li>
-      </ul>
-      <div class="header-container" data-aos="fade-up" data-aos-delay="400">
-        <h4 class="title">Graphic Designer</h4>
-        <h5 class="location">American Campus Communities</h5>
-        <h5 class="dates">May 2015 - May 2018</h5>
-      </div>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Designed a variety of materials for nationwide properties including logos, billboards, t-shirts, web graphics, print materials, social media graphics, and more.</li>
-        <li>Created up to 200 unique marketing assets weekly.</li>
-        <li>Front runner in the creation of Snapchat filters company-wide bringing in millions of views to property events and overall property awareness.</li>
-        <li>Captured and edited photography for use on social media and marketing materials across all properties nationwide</li>
-      </ul>
-      <div class="header-container" data-aos="fade-up" data-aos-delay="400">
-        <h4 class="title">Graphic Designer</h4>
-        <h5 class="location">Northern Arizona University</h5>
-        <h5 class="dates">July 2013 - May 2015</h5>
-      </div>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Responsible for advertisement and campaign designs for many departments throughout NAU including EMSA Communications, Health Promotions, Athletics, Admissions, and others.</li>
-        <li>Created a variety of materials for department events including logos, flyers, social media graphics, brochures, newsletters, posters and various promo.</li>
-        <li>Assisted in the interview process for additional design &amp; creative positions within the departments</li>
-      </ul>
-    </div>
-    <div class="skills-title" data-aos="fade-up" data-aos-delay="300">
-      <h3 class="text-box">Skills</h3>
-    </div>
-    <div class="skills-content-a" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title underline-a" style="margin-bottom: 10px;">Design <br>
-        Skills</h4>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Web Design</li>
-        <li>Digital &amp; Print Design</li>
-        <li>Brand Identity</li>
-        <li>Illustration</li>
-        <li>UX/UI Design</li>
-        <li>Logo Creation</li>
-        <li>Photography</li>
-        <li>Motion Graphics</li>
-      </ul>
-    </div>
-    <div class="skills-content-b" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title underline-b" style="margin-bottom: 10px;">Software &amp; <br>
-        Applications</h4>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Adobe Creative Products
-          <ul style="padding: 10px 20px 0px;">
-            <li>Illustrator</li>
-            <li>InDesign</li>
-            <li>PhotoShop</li>
-            <li>Dreamweaver</li>
-            <li>After Effects</li>
-            <li>Premiere Pro</li>
-            <li>XD</li>
-            <li>Lightroom</li>
-          </ul>
-        </li>
-        <li>Microsoft Office</li>
-      </ul>
-    </div>
-    <div class="skills-content-c" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title underline-c" style="margin-bottom: 10px;">Coding <br>
-        Languages</h4>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>HTML5</li>
-        <li>CSS3</li>
-        <li>Git</li>
-        <li>Basic Javascript &amp; JQuery</li>
-        <li><b>Currently Learning:</b> Intermediate Javascript &amp; PHP</li>
-      </ul>
-    </div>
-    <div class="edu-title">
-      <h3 class="text-box" data-aos="fade-up" data-aos-delay="300">Education</h3>
-    </div>
-    <div class="edu-content" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title">Bachelor's Degree in Visual Communication | Emphasis in Graphic Design</h4>
-      <h5>Northern Arizona University | Cum Laude | 3.7 GPA | Dean’s List</h5>
-      <br/>
-      <h4 class="title">Associate's Degree in Liberal Arts</h4>
-      <h5>Pima Community College</h5>
-      <br/>
-      <h4 class="title">CURRENTLY PURSUING: <br/>
-        Master's Degree in Business Administration | Emphasis in Marketing</h4>
-      <h5>Southern New Hampshire University</h5>
-    </div>
-    <div class="awards-title">
-      <h3 class="text-box" data-aos="fade-up" data-aos-delay="300">Awards</h3>
-    </div>
-    <div class="awards-content" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title">"Complete Campaign" Award</h4>
-      <h5>Marketing &amp; Business Development Council Diamond Awards</h5>
-      <p>Creation of Marketing Campaign, "Your Story, Our Story"</p>
-      <h4 class="title">"Social Media" Award</h4>
-      <h5>Marketing &amp; Business Development Council Diamond Awards</h5>
-      <p>Creation of Social Media Marketing Campaign</p>
-      <h4 class="title">TrailBlazer Award</h4>
-      <h5>American Campus Communities</h5>
-      <p>Introduction of Social Media Platform Marketing</p>
-    </div>
-    <div class="vol-title">
-      <h3 class="text-box" data-aos="fade-up" data-aos-delay="300">Volunteer</h3>
-    </div>
-    <div class="vol-content" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title">Creative Strategist | Video Production Director | Multimedia Designer</h4>
-      <h5 class="title">Casas Church</h5>
-      <ul>
-        <li>Collaborate with Casas Staff in the creative development of elements within services</li>
-        <li>Assist in live production of services to include directing full live camera team or assisting in the operation of cameras.</li>
-        <li>Create graphics and media for services to include, but not limited to, series images, bumper videos, social media graphics, large exterior banners and posters, &amp; LED Backdrops.</li>
-      </ul>
-    </div>
-  </div>    <div class="btn"><a class="custom-btn" href="https://www.dropbox.com/s/s5qcm75qo0dtarv/Resume%202021%20-New.pdf?dl=0" alt="Tanner Grammar Resume download" download target="_blank">Download Resume</a></div>
-</div>
-<!--------------> 
-<!-- FOOTER AREA -->
-<footer id="footer">
-  <div class="footer-legal">
-    <p class="copyright">© 2020 Tanner Grammar. All Rights Reserved</p>
-    <div class="hand-crafted">
-      <p>Handmade in Tucson, Arizona</p>
-      <span class="az-icon"></span></div>
-  </div>
-  <ul id="social-nav">
-    <li class="li-link"><a href="https://www.linkedin.com/in/tgrammar/" target="_blank"><img src="tgrammar.bitbucket.io/images/Social/li-2.png" alt="LinkedIn Icon"></a></li>
-    <li class="ig-link"><a href="https://www.instagram.com/tg_design/" target="_blank"><img src="tgrammar.bitbucket.io/images/Social/ig-2.png" alt="Instagram Icon"></a></li>
-    <li class="fb-link"><a href="https://www.facebook.com/tgrammar" target="_blank"><img src="tgrammar.bitbucket.io/images/Social/fb-2.png" alt="Facebook Icon"></a></li>
-  </ul>
-</footer>
-<!--------------> 
-<script type="text/javascript" src="https://code.jquery.com/jquery-3.3.1.min.js"></script> <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script> 
-<script type="text/javascript" src="tgrammar.bitbucket.io/js/site.js"></script><script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script> 
-<script>
-  AOS.init();
-</script>
-</body>
-</html>
 <div class="main-nav"  data-aos="fade-up" data-aos-delay="1200"> <img src="images/Logo-dark.png" alt="Main Logo" id="nav-logo" onclick="navToggle(this)">
   <div id="nav-container">
     <ul id="nav">
@@ -929,13 +198,34 @@
         <div class="two-col">
           <p>For two years, I spent my career as an in-house Multimedia Designer &amp; Creative Lead for Vantage West Credit Union.</p>
           <p>As a part of my position, I created a multitude of different marketing materials including murals, print materials, and basic motion graphics. I was responsible for the <strong>Creative and Marketing Strategy</strong> as the <strong>Premier Lead Sponsor of Dusk Music Festival</strong> and the creative direction of the Super Saver Program, a child savings program redesign.</p>
+          <h4>Social Media Award</h4>
+          <p>A part of the Creative and Marketing Strategy was social media to which I built and led a campaign highlighting the stories of Vantage West Employees and Members. It recieved two awards including "Social Media" and "Complete Campaign" and the CRedit Union National Association Diamond Awards.</p>
+          <hr>
           <p>The visuals here are only a select few examples of the work I produced and directed in my time including recent mural installations (designed and commisoned by me in Vantage West's corporate building and North Stapley Branch), advertising motion graphics and marketing materials.</p>
         </div>
       </div>
     </div>
-    <img src="images/Projects/Vantage West" alt="" style="width: 100%; margin: 30px auto 0;">
-    <div class="project-highlight-img"> <img src="images/Projects/Vantage West" alt="A Screenshot of Antonio Brown's Boomin Experience Podcast Cover" width="100%"> </div>
-    <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
+    <div class="wpa-container">
+      <h4>Murals</h4>
+      <div class="two-column-container"> <img src="images/Projects/Vantage West/corporate-mural.png" alt="Corporate Mural" width="100%"> <img src="images/Projects/Vantage West/stapley-mural.JPG" alt="North Stapley Mural" width="100%"></div>
+      <h4>Marketing Materials</h4>
+      <div class="vantage-grid"><img src="images/Projects/Vantage West/pick-2-buckslip.png" alt="North Stapley Mural" width="100%"><img src="images/Projects/Vantage West/ss-website.png" alt="North Stapley Mural" width="100%"><img src="images/Projects/Vantage West/ss-sticker2.png" alt="North Stapley Mural" width="100%"><img src="images/Projects/Vantage West/ss-buckslip.png" alt="North Stapley Mural" width="100%"></div>
+      <h4>Motion Graphics</h4>
+      <div class="two-column-container">
+        <div>
+          <video width="100%" controls>
+            <source src="images/Projects/Vantage West/pick-two.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div>
+          <video width="100%" controls>
+            <source src="images/Projects/Vantage West/cds.mp4" type="video/mp4">
+          </video>
+          <p>In Collaboration With Brink Media Group</p>
+        </div>
+      </div>
+      <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
+  </div>
   <div id="wpa" class="project-highlight">
     <h2>WPA Prints</h2>
     <div class="project-highlight-grid">
@@ -977,10 +267,17 @@
         <h3>Summary</h3>
         <p>The past two years of my career, I have been with Pima Community College as an In-house Senior Web Designer.</p>
         <p>I started by helping create a templating system for PimaOnline courses to allow instructors to select a variety of online course web designs to best fit their content. I was responsible for the overall design including front-end development. I then moved to Pima's web team doing large improvements to the <a href="https://www.pima.edu" target="_blank">Pima website</a>.</p>
-        <p>I have since fully designed and developed a <a href="https://www.pima.edu/faculty" target="_blank">Web Brand Guide</a>, a <a href="https://www.pima.edu/academics-programs/pimaonline/time-management.html" target="_blank">Time Management Calculator</a>, and many design improvements, icons and design guidance.</p>
+        <p>I have since fully designed and developed a <a href="https://www.pima.edu/faculty-staff/brand/index.html" target="_blank">Web Brand Guide</a>, a <a href="https://www.pima.edu/academics-programs/pimaonline/time-management.html" target="_blank">Time Management Calculator</a>, and many design improvements, icons and design guidance.</p>
       </div>
     </div>
-    <div class="project-highlight-img"> <img src="images/Projects/Boomin Podcast/Boomin-Podcast-Cover.jpeg" alt="A Screenshot of Antonio Brown's Boomin Experience Podcast Cover" width="100%"></div>
+    <div class="four-column-container"> <img src="images/Projects/Pima/chat-icon.png" alt="" width="100%"> <img src="images/Projects/Pima/location-icon1.png" alt="" width="100%"> <img src="images/Projects/Pima/degree-icon.png" alt="" width="100%"><img src="images/Projects/Pima/schedule-icon.png" alt="" width="100%"> </div>
+    <div class="two-column-container">
+      <div>
+        <p>Object 1</p>
+        <p>Object 2</p>
+        <p>Object 3</p>
+      </div>
+      <a href="https://www.pima.edu/academics-programs/pimaonline/time-management.html" target="_blank"><img src="images/Projects/Pima/time.png" alt="" width="100%"></a></div>
     <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
   <div id="simpocracy" class="project-highlight">
     <h2>Simpocracy</h2>
@@ -1003,6 +300,12 @@
         </div>
       </div>
     </div>
+    <div class="simpocracy-container">
+      <div class="s-logo"> <img src="images/Projects/Simpocracy/Simpocracy.jpg" alt="Simpocracy Logo" width="100%" style="margin: auto;"></div>
+      <div class="s-icons"> <img src="images/Projects/Simpocracy/Simpocracy-Icons.jpg" alt="Simpocracy Logo" width="100%" style="margin: aauto;"></div>
+      <div class="s-colors"> <img src="images/Projects/Simpocracy/Simpocracy-Colors2.jpg" alt="Simpocracy Logo" width="100%" style="margin: auto;"></div>
+      <div class="s-verified"> <img src="images/Projects/Simpocracy/Simpocracy-Verified.jpg" alt="Simpocracy Logo" width="100%" style="margin: auto;"></div>
+    </div>
     <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
   <div id="amcampus" class="project-highlight">
     <h2>American Campus Communities</h2>
@@ -1023,13 +326,19 @@
           <p>When Snapchat introduced filters for the public, I immediately jumped on the idea. ACC was falling short in their social media presence and knowing the usage of snapchat in the college environment, I knew that the next step for us was to create filters for students to use at events and around the communities.</p>
           <p>Part of the ACC brand is consistency through all of our markets and finding a way to brand our communities together within a market. With that in mind, I created a few templates for communities to use in single are joint market settings. I also created these filters with consistency between them in mind but also giving a little bit of creative freedom to call out different events or call outs.Our filters virtually cost us next to nothing and saw millions of views.</p>
           <h4>Photography</h4>
-          <p>This is a short sample of some of the photography I have taken for multiple companies including Vantage West Credit Union and American Campus Communities. American Campus' internal social media catalogue is available for 200+ communities to use the photos on their Social Media pages to advertise for events, post about holidays, and much more.</p>
+          <p>Below is a short sample of some of the photography I have taken for American Campus Communities. American Campus' internal social media catalogue is available for 200+ communities to use the photos on their Social Media pages to advertise for events, post about holidays, and much more.</p>
           <h4>T-Shirt Designs</h4>
-			<p>One of my favorite things is custom T-shirt designs. We would make shirts for our communities that are somehow involved with the school, location or community but also make them exciting and enticing for students to pick up and wear around campus. Here are a few examples of some design I have recently created.</p>
+          <p>One of my favorite things is custom T-shirt designs. We would make shirts for our communities that are somehow involved with the school, location or community but also make them exciting and enticing for students to pick up and wear around campus. Here are a few examples of some design I have recently created.</p>
         </div>
       </div>
-      <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
-  </div>
+    </div>
+    <h4>Snapchat Filters</h4>
+    <div class="three-column-container"> <img src="images/Projects/ACC/Snapchat Filters/ACCGeofilter-1.jpg" alt="" width="100%"><img src="images/Projects/ACC/Snapchat Filters/IMG_0711.jpg" alt="" width="100%"><img src="images/Projects/ACC/Snapchat Filters/ACCGeofilter-2.jpg" alt="" width="100%"></div>
+    <h4>Photography</h4>
+    <div class="four-column-container"> <img src="images/Projects/ACC/Photos/photo1.jpg" alt="" width="100%"><img src="images/Projects/ACC/Photos/photo2.jpg" alt="" width="100%"><img src="images/Projects/ACC/Photos/photo3.jpg" alt="" width="100%"><img src="images/Projects/ACC/Photos/photo4.jpg" alt="" width="100%"></div>
+    <h4>T-Shirt Designs</h4>
+    <div class="project-highlight-img"> <img src="images/Projects/ACC/Tshirts/Tshirt-Mockup-1.jpg" alt="" width="100%"> </div>
+    <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
   <div id="starwars" class="project-highlight">
     <h2>The Wars Prints</h2>
     <div class="project-highlight-grid">
@@ -1041,12 +350,12 @@
       </div>
       <div class="summary-col">
         <h3>Summary</h3>
-          <p>My love for "the wars in the stars" inspired me to create some fun WPA style landscapes of my favorite movies (1, 2 &amp; 3 don't count - everyone knows that).</p><p>In each print, I tried to find a scene of the movie that really resonated with the overall storyline of the film. Much like my other WPA style prints, I only highlighted important features of each scene. </p>
+        <p>My love for "the wars in the stars" inspired me to create some fun WPA style landscapes of my favorite movies (1, 2 &amp; 3 don't count - everyone knows that).</p>
+        <p>In each print, I tried to find a scene of the movie that really resonated with the overall storyline of the film. Much like my other WPA style prints, I only highlighted important features of each scene.</p>
       </div>
-		<div class="wpa-container">
-			<h4>Swim, Bike, Run Series</h4>
-        <div class="two-column-container"><img src="images/Projects/Star Wars/New-Hope.jpg" alt=""> <img src="images/Projects/Star Wars/Empire-Strikes-Back.jpg" alt=""> <img src="images/Projects/Star Wars/Empire-Strikes.jpg" alt=""> <img src="images/Projects/Star Wars/Force-Awakens.jpg" alt=""></div>
-		</div>
+      <div class="wpa-container">
+        <div class="two-column-container wars"><img src="images/Projects/Star Wars/New-Hope.jpg" alt=""> <img src="images/Projects/Star Wars/Empire-Strikes-Back.jpg" alt=""> <img src="images/Projects/Star Wars/Empire-Strikes.jpg" alt=""> <img src="images/Projects/Star Wars/Force-Awakens.jpg" alt=""></div>
+      </div>
     </div>
   </div>
   <div id="own" class="project-highlight">
@@ -1063,10 +372,15 @@
       <div class="summary-col">
         <h3>Summary</h3>
         <div class="two-col">
-          <p>Among the many stresses of the pandemic, we saw millions lose their jobs. With that many were on the look out for new work quickly. Our Worth Network, OWN, is a local start up attempting to find an opportunity to assist those looking for temporary or permanent "gigs" and vice versa. I was contracted out to help their team come up with a brand identity and web presence that would be sent to developers. *Since Employment Opportunities have been on the rise, OWN has since been on a hiatus.*</p>
+          <p>Among the many stresses of the pandemic, we saw millions lose their jobs. With that many were on the look out for new work quickly. Our Work Network, OWN, is a local start up attempting to find an opportunity to assist those looking for temporary or permanent "gigs" and vice versa. I was contracted out to help their team come up with a brand identity and web presence that would be sent to developers. Below is a few snapshots of the Web and Brand Identity. *OWN has since been on a hiatus.*</p>
         </div>
       </div>
     </div>
+    <div class="project-highlight-img"> <img src="images/Projects/OWN/ownbrand-horiz.png" alt="" width="100%"></div>
+    <div class="project-highlight-img"> <img src="images/Projects/OWN/own1.png" alt="" width="100%"></div>
+    <div class="project-highlight-img"> <img src="images/Projects/OWN/own-colors.png" alt="" width="100%"></div>
+    <div class="project-highlight-img"> <img src="images/Projects/OWN/own-about.jpg" alt="" width="100%"></div>
+    <div class="project-highlight-img"> <img src="images/Projects/OWN/own-logo.jpg" alt="" width="100%"></div>
     <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
   <div id="odyssey" class="project-highlight">
     <h2>Odyssey Limited Wear</h2>
@@ -1076,14 +390,17 @@
         <ul>
           <li>Business Development</li>
           <li>Creative Development</li>
+          <li>Web Design</li>
         </ul>
       </div>
       <div class="summary-col">
         <h3>Summary</h3>
-
-          <p>Odyssey Limited is a personal project I have been developing, looking to go live at the end of 2022. An apparel and community project, the goal is to give comfortable and trendy apparel to the public while giving back to areas that need most. Every item of apparel will have a portion of its proceeds donated to natural and wildlife charities.</p>
+        <p>Odyssey Limited is a personal project I have been developing, looking to go live at the end of 2022. An apparel and community project, the goal is to give comfortable and trendy apparel to the public while giving back to areas that need most. Every item of apparel will have a portion of its proceeds donated to natural and wildlife charities.</p>
+        <p>Below is a sneak peak portion of the Website Design and brand style to come</p>
       </div>
     </div>
+    <div class="project-highlight-img"> <img src="images/Projects/Odyssey/O-home.jpg" alt="" width="100%"></div>
+    <div class="project-highlight-img"> <img src="images/Projects/Odyssey/O-shop.jpg" alt="" width="100%"></div>
   </div>
   <div id="project520" class="project-highlight">
     <h2>Project 520 Dance Studio</h2>
@@ -1101,6 +418,7 @@
         </div>
       </div>
     </div>
+    <div class="project-highlight-img"> <img src="images/Projects/520/520_full.png" alt="" width="100%"></div>
   </div>
   <div id="dotucson" class="project-highlight">
     <h2>Do Tucson</h2>
@@ -1109,16 +427,19 @@
         <h3>Scope</h3>
         <ul>
           <li>Logo Design</li>
-			<li>Web Design</li>
+          <li>Web Design</li>
         </ul>
       </div>
       <div class="summary-col">
         <h3>Summary</h3>
         <div class="two-col">
-          <p>DoTucson is a web location to satisfy all your curiosities about what is going on in the city, local restaurants, hotels, and events as well as where to permanently stay if you are looking for a permanent stay.</p><p>I was approached by the client to develop their overall brand identity and UX/UI design to hand over to a developer.</p><p>After design of this mark and site, I was brought on to help as a freelance creative strategist and director as a larger design paradigm assisting with the design and development direction from an external design firm.</p>
+          <p>DoTucson is a web location to satisfy all your curiosities about what is going on in the city, local restaurants, hotels, and events as well as where to permanently stay if you are looking for a permanent stay.</p>
+          <p>I was approached by the client to develop their overall brand identity and UX/UI design to hand over to a developer. After design of this mark and site, I was brought on to help as a freelance creative strategist and director as a larger design paradigm assisting with the design and development direction from an external design firm.</p>
+          <p>That project is currently under development but this is from the presented below is from the original scope of work before i was approached at a bigger role.</p>
         </div>
       </div>
     </div>
+    <div class="project-highlight-img"> <img src="images/Projects/DoTucson/dotucson.png" alt="" width="100%"></div>
   </div>
   <div id="gentleman" class="project-highlight">
     <h2>The Gentleman's Collection</h2>
@@ -1132,10 +453,14 @@
       <div class="summary-col">
         <h3>Summary</h3>
         <div class="two-col">
-          <p>This Package is a mock up for a possible new underwear branding idea. The overall idea is to take the embarrassment out of buying underwear by creating a bold and discrete packaging, yet still building confidence in buying the underwear creating assurance in the customer that this is the right product to buy. This was a school project with the direction to redesign a product you can find in stores.</p><p>The overall design of the product was simple. I wanted to create a package that wasn't like the basic packaging for mens underwear but not to crazy to take away from the functionality. I decided the best way to do this was make a nice stiff packaging unlike most underwear packaging and insert a external cover flap that would easily give the "discreteness" wanted and also allow for more space to give information. I also decided to go with a very clean bold design that didn't distract the customer from the purpose of the product and also give them a feel that they were buying a higher quality product.</p><p>The idea started small. My main goal was to make buying underwear less embarrassing so I new the easy way to do that was to hide the underwear and also get rid of the male models on the front. I also found that guys don’t want to buy underwear that is colorful, usually. So taking away a lot of the color would be the next step.</p>
+          <p>This Package is a mock up for a possible new underwear branding idea. The overall idea is to take the embarrassment out of buying underwear by creating a bold and discrete packaging, yet still building confidence in buying the underwear creating assurance in the customer that this is the right product to buy. This was a school project with the direction to redesign a product you can find in stores.</p>
+          <p>The overall design of the product was simple. I wanted to create a package that wasn't like the basic packaging for mens underwear but not to crazy to take away from the functionality. I decided the best way to do this was make a nice stiff packaging unlike most underwear packaging and insert a external cover flap that would easily give the "discreteness" wanted and also allow for more space to give information. I also decided to go with a very clean bold design that didn't distract the customer from the purpose of the product and also give them a feel that they were buying a higher quality product.</p>
+          <p>The idea started small. My main goal was to make buying underwear less embarrassing so I new the easy way to do that was to hide the underwear and also get rid of the male models on the front. I also found that guys don’t want to buy underwear that is colorful, usually. So taking away a lot of the color would be the next step.</p>
         </div>
       </div>
     </div>
+    <div class="two-column-container"> <img src="images/Projects/Gentlemans Package/Pic1 Edit.png" alt="" width="100%"><img src="images/Projects/Gentlemans Package/Boxer Briefs.jpg" alt="" width="100%"></div>
+    <div class="two-column-container"> <img src="images/Projects/Gentlemans Package/Boxers.jpg" alt="" width="100%"><img src="images/Projects/Gentlemans Package/Briefs.jpg" alt="" width="100%"></div>
   </div>
   <div id="lowpoly1" class="project-highlight">
     <h2>Low Poly Profiles and Prints</h2>
@@ -1148,18 +473,20 @@
       </div>
       <div class="summary-col">
         <h3>Summary</h3>
-        <div class="two-col">
-          <p>A passion of mine has been Low Poly Images and I have been contracted on multiple occasions to create some Profiles in the low poly style. Below is a few versions of these commisions.</p></div>       <div class="lowpoly-container">
-        <h4>Black and White Series</h4><div class="two-col">
-			<p>I go very minimal with the background and and it plays really well with the over all low poly look. The grayscale was something I really enjoyed working on and I believe added more to the low ploy effect of each piece. The single color triangle on each defines each character and adds feeling and moods to each piece. I also decided to take the low poly a step further and add "breaking" into each piece but I was very strategic on placement and how I wanted it to look. For instance Health Ledger's Joker had a lot of sporadic pieces flying out from his head. Its subtle but adds a lot more to each character and piece.</p></div>
-        <div class="series-container"> <img src="#" alt=""> <img src="#" alt=""> <img src="#" alt=""> </div>
-		  <h4>FoodMix Series</h4><p>Commissioned for a food marketing company called FoodMix as a part of a marketing campaign. Similar to the above, they enjoyed the broken look but wanted all color portraits</p>
-        <div class="series-container"> <img src="#" alt=""> <img src="#" alt=""> <img src="#" alt=""> </div>
-        <h4>Family Series</h4>
-        <div class="series-container"><p>This final series is a sample of where i started, without the fractured look for a personal project.</p> <img src="#" alt=""> <img src="#" alt=""> <img src="#" alt=""> </div>
-      </div>
+        <p>A passion of mine has been Low Poly Images and I have been contracted on multiple occasions to create some Profiles in the low poly style. Below is a few versions of these commisions.</p>
       </div>
     </div>
+    <h4>Black and White Series</h4>
+    <div class="two-col">
+      <p>I go very minimal with the background and and it plays really well with the over all low poly look. The grayscale was something I really enjoyed working on and I believe added more to the low ploy effect of each piece. The single color triangle on each defines each character and adds feeling and moods to each piece. I also decided to take the low poly a step further and add "breaking" into each piece but I was very strategic on placement and how I wanted it to look. For instance Health Ledger's Joker had a lot of sporadic pieces flying out from his head. Its subtle but adds a lot more to each character and piece.</p>
+    </div>
+    <div class="three-column-container"> <img src="images/Projects/Opie/Opie.png" alt=""> <img src="images/Projects/Opie/JokerInsta.png" alt=""> <img src="images/Projects/Opie/JonInsta.png" alt=""> </div>
+    <h4>FoodMix Series</h4>
+    <p>Commissioned for a food marketing company called FoodMix as a part of a marketing campaign. Similar to the above, they enjoyed the broken look but wanted all color portraits</p>
+    <div class="four-column-container"> <img src="images/Projects/FoodMix/Female-2.png" alt=""> <img src="images/Projects/FoodMix/Male-1.png" alt=""> <img src="images/Projects/FoodMix/Male-2.png" alt=""> <img src="images/Projects/FoodMix/Female-1.png" alt=""></div>
+    <h4>Family Series</h4>
+    <p>This final series is a sample of where i started, without the fractured look for a personal project.</p>
+    <div class="three-column-container"> <img src="images/Projects/Low Poly Portraits/Shelby-Grammar.jpg" alt=""> <img src="images/Projects/Low Poly Portraits/Tanner-Grammar.jpg" alt=""> <img src="images/Projects/Low Poly Portraits/Tyler-Grammar.jpg" alt=""> </div>
   </div>
   <div id="casas" class="project-highlight">
     <h2>Casas Church</h2>
@@ -1168,15 +495,24 @@
         <h3>Scope</h3>
         <ul>
           <li>Print Design</li>
-		  <li>Media Design</li>
-		  <li>Large Format</li>
+          <li>Media Design</li>
+          <li>Large Format</li>
         </ul>
       </div>
       <div class="summary-col">
         <h3>Summary</h3>
-          <p>I have had the opportunity to create a few designs for Casas Church on a large scale. With some branding updates, the Church needed some Large Format Designs created for their campus and also some video and media created for a largely advertised series held.</p><p> This is a collection of a few of the multimedia desigsn I've created for them.</p>
+        <p>I have had the opportunity to create a few designs for Casas Church on a large scale. With some branding updates, the Church needed some Large Format Designs created for their campus and also some video and media created for a largely advertised series held.</p>
+        <p> This is a collection of a few of the multimedia desigsn I've created for them.</p>
       </div>
     </div>
+    <div class="project-highlight-img">
+      <video width="100%" controls>
+        <source src="images/Projects/Casas/WhatIfBump_Ryan.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="two-column-container"> <img src="images/Projects/Casas/what-if-IMAG.png" alt="" width="100%"><img src="images/Projects/Casas/WelcomeCenter.png" alt="" width="100%"></div>
+    <div class="three-column-container"> <img src="images/Projects/Casas/Planter1.png" alt="" width="100%"><img src="images/Projects/Casas/Planter5.png" alt="" width="100%"><img src="images/Projects/Casas/Planter4.png" alt="" width="100%"></div>
+    <div class="three-column-container"> <img src="images/Projects/Casas/Planter3.png" alt="" width="100%"><img src="images/Projects/Casas/Planter2.png" alt="" width="100%"><img src="images/Projects/Casas/Planter6.png" alt="" width="100%"></div>
   </div>
   <div id="bpn" class="project-highlight">
     <h2>BPN Supplements</h2>
@@ -1194,6 +530,8 @@
         </div>
       </div>
     </div>
+    <div class="three-column-container"> <img src="images/Projects/BPN/build-recover.png" alt="" width="100%"><img src="images/Projects/BPN/Greends-IG.png" alt="" width="100%"> <img src="images/Projects/BPN/BPN Cracked.png" alt="" width="100%"></div>
+    <div class="two-column-container"> <img src="images/Projects/BPN/Greens Web Banner 1.png" alt="" width="100%"><img src="images/Projects/BPN/Screen Shot 2019-04-07 at 11.43.17 PM.png" alt="" width="100%"></div>
   </div>
   <div id="wiseguy" class="project-highlight">
     <h2>JT Wiseguy Media Group</h2>
@@ -1207,10 +545,13 @@
       <div class="summary-col">
         <h3>Summary</h3>
         <div class="two-col">
-          <p>This is a mark creation for a very talented videographer and photographer. The client wanted a lot of things to go into the design and I did my best to accommodate everything I could. It needed to have an edgy side for his fitness and musical side of his portfolio but also something a bit more light hearted for some landscape work and other ventures. He wanted a representation of a camera lens and flare in his logo which I used to wrap the main mark. The Final mark shows all the elements the client wanted.</p><p>It included a JT and a hidden W, which seconds as a mountain range; The camera lens which really attaches well to the JT Mark and even the W/Mountains with the camera flare looking like a sun/moon; as well as the edgy but light hearted overall feel. If you enjoyed the images more than the logo <i>(which I kind of hope you didn't)</i> you should check out some more of his stuff on Instagram <a href="www.instagram.com/jtwiseguy" target="_blank">@jtwiseguy</a>.</p>
+          <p>This is a mark creation for a very talented videographer and photographer. The client wanted a lot of things to go into the design and I did my best to accommodate everything I could. It needed to have an edgy side for his fitness and musical side of his portfolio but also something a bit more light hearted for some landscape work and other ventures. He wanted a representation of a camera lens and flare in his logo which I used to wrap the main mark. The Final mark shows all the elements the client wanted.</p>
+          <p>It included a JT and a hidden W, which seconds as a mountain range; The camera lens which really attaches well to the JT Mark and even the W/Mountains with the camera flare looking like a sun/moon; as well as the edgy but light hearted overall feel. If you enjoyed the images more than the logo <i>(which I kind of hope you didn't)</i> you should check out some more of his stuff on Instagram <a href="www.instagram.com/jtwiseguy" target="_blank">@jtwiseguy</a>.</p>
         </div>
       </div>
     </div>
+    <div class="project-highlight-img" > <img src="images/Projects/JT Wiseguy/JT-INSTA-3.png" alt="" width="100%"> </div>
+    <div class="two-column-container"> <img src="images/Projects/JT Wiseguy/JT-INSTA.png" alt="" width="100%"><img src="images/Projects/JT Wiseguy/JT-INSTA-2.png" alt="" width="100%"></div>
   </div>
   <div id="IA-logo" class="project-highlight">
     <h2>IA Logo</h2>
@@ -1223,9 +564,11 @@
       </div>
       <div class="summary-col">
         <h3>Summary</h3>
-          <p>I was contracted to created a mark for a small fitness clothing company and gym with the initials "IA", however after creation of the mark, communication unknowingly stopped and we never reconnected on the brand needs so this mark goes unused. However, I found it - and the client found it - strong and bold. It's versatile and edgy with a clean and modern approach.</p>
+        <p>I was contracted to created a mark for a small fitness clothing company and gym with the initials "IA", however after creation of the mark, communication unknowingly stopped and we never reconnected on the brand needs so this mark goes unused. However, I found it - and the client found it - strong and bold. It's versatile and edgy with a clean and modern approach.</p>
       </div>
     </div>
+    <div class="project-highlight-img" > <img src="images/Projects/Iron Arsenal/Logo-horiz.png" alt="" width="100%"> </div>
+    <div class="two-column-container"> <img src="images/Projects/Iron Arsenal/Logo-Vert-Grey.png" alt="" width="100%"><img src="images/Projects/Iron Arsenal/Logo-Vert-Purple.png" alt="" width="100%"></div>
   </div>
   <div id="aki" class="project-highlight">
     <h2>Aki Tea Packaging</h2>
@@ -1245,6 +588,10 @@
         </div>
       </div>
     </div>
+    <div class="project-highlight-img" > <img src="images/Projects/Aki Packaging/_MG_5319.jpg" alt="" width="100%"> </div>
+    <div class="wpa-container">
+      <div class="three-column-container"> <img src="images/Projects/Aki Packaging/Black Side.jpg" alt="" width="100%"> <img src="images/Projects/Aki Packaging/Green Side.jpg" alt="" width="100%"> <img src="images/Projects/Aki Packaging/Jasmine Side.jpg" alt="" width="100%"> </div>
+    </div>
   </div>
   <div id="airwave" class="project-highlight">
     <h2>Airwave Technologies</h2>
@@ -1257,11 +604,12 @@
       </div>
       <div class="summary-col">
         <h3>Summary</h3>
-
-          <p>Airwave Technologies was a small business created to capture coast side drone footage of wind and wave surfers. I was contracted to created a mark, however shortly after creation, they pivoted with their small business into real estate drone footage so this mark goes unused and is for sale.</p>
-
+        <p>Airwave Technologies was a small business created to capture coast side drone footage of wind and wave surfers. I was contracted to created a mark, however shortly after creation, they pivoted with their small business into real estate drone footage so this mark goes unused and is for sale.</p>
       </div>
     </div>
+    <div class="project-highlight-img" > <img src="images/Projects/Airwave/logo.png" alt="" width="100%"> </div>
+    <div class="project-highlight-img" > <img src="images/Projects/Airwave/Logo-grid.png" alt="" width="100%"> </div>
+    <div class="project-highlight-img" > <img src="images/Projects/Airwave/duo-mark.png" alt="" width="100%"> </div>
   </div>
   <div id="great-wave" class="project-highlight">
     <h2>The Great Wave Print</h2>
@@ -1274,11 +622,10 @@
       </div>
       <div class="summary-col">
         <h3>Summary</h3>
-      
-          <p>A personal love of mine is the "Great Wave of Kanagawa" by Hokusai. So much so that I've tattooed it on my body. I decided to illustrate it myself and create a version like it to be printed as a poster to display and this was the outcome.</p>
-       
+        <p>A personal love of mine is the "Great Wave of Kanagawa" by Hokusai. So much so that I've tattooed it on my body. I decided to illustrate it myself and create a version like it to be printed as a poster to display and this was the outcome.</p>
       </div>
     </div>
+    <div class="project-highlight-img" > <img src="images/Projects/Great Wave/Great-Wave.png" alt="" width="100%"> </div>
   </div>
 </div>
 <!--------------> 
@@ -1289,7 +636,7 @@
     <div class="short-bio" data-aos="fade-up" data-aos-delay="300">
       <h3>World Traveler, Football Fanatic <span class="script">&amp;</span> <br>
         lover of all things food related.</h3>
-      <p>For more than 8 and a half years, I have been a creative in multiple design fields. Starting my career as a Graphic Designer turned Multimedia Designer, to now <strong>Web/Visual Designer</strong> and <strong>Creative Lead</strong>.</p>
+      <p>For almost 10 years, I have been a creative in multiple design fields. Starting my career as a Graphic Designer turned Multimedia Designer, to now <strong>Web/Visual Designer</strong> and <strong>Creative Lead</strong>.</p>
       <p>In my free time, I volunteer as a Tech Director &amp; Creative Strategist, enjoy playing guitar, video games and watching my Las Vegas Raiders or the newest Netflix series.</p>
       <p>I spent most of my childhood overseas in Germany, Saudi Arabia and Australia, and moved to the United States living in Arizona and Texas. I always enjoy traveling to new and exciting places <em>&#40;as I'm constantly in search of the best tacos&#41;</em>.</p>
       <p>A jack of all trades, I'm an eclectic personality with all kinds of interests and creativity. With skills in both basic <strong>front-end web development</strong>, <strong>creative project management</strong> and <strong>many design areas</strong>, I have the skill set to take <i>any area</i> to the next level.</p>
@@ -1322,11 +669,10 @@
         <h5 class="dates">December 2019 - Present</h5>
       </div>
       <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Provide technical assistance, visual leadership, and coding support ensuring quality end products.</li>
-        <li>Perform HTML/CSS and image updates to external and internal websites</li>
-        <li>Designed, coded and developed web pages for complex online courses using HTML/CSS, as well as basic JS/JQuery functions for interactivity and version control with GIT and BitBucket.</li>
-        <li>Development of webpage template library and control a custom built templating system for use across all courses throughout the college to develop consistency and ease of use.</li>
-        <li>Research, conceptualize, design and test new and engaging enhancements to websites on a consistent basis</li>
+        <li>Provide visual leadership and code support to ensure quality end products.</li>
+        <li>Design &amp; develop pages on college websites and online courses using multiple front-end coding languages and libraries. </li>
+        <li>Developed webpage template library and controlled a custom built templating system for use across all courses throughout the college.</li>
+        <li>Research, conceptualize, design and test new and engaging enhancements to websites on a consistent basis.</li>
       </ul>
       <div class="header-container" data-aos="fade-up" data-aos-delay="400">
         <h4 class="title">Multimedia Designer</h4>
@@ -1334,10 +680,9 @@
         <h5 class="dates">May 2018 - December 2019</h5>
       </div>
       <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Design a variety of materials for both internal and external marketing needs including but not limited to print materials (newsletters, posters, direct mailers, etc.) web &amp; email graphics, animations, photography, and ad hoc media requests.</li>
-        <li>Provide creative direction into the development of marketing assets and campaigns</li>
-        <li>Hold contracts and interface with outside vendors including but not limited to print, marketing agencies and sign contractors.</li>
-        <li>Provide graphic and basic HTML/CSS coding assistance to team members for the development of marketing emails, web pages and social media.</li>
+        <li>Provide creative direction into the development of marketing assets, campaigns,marketing emails, webpages and social media to internal stakeholders and external vendors and contractors.</li>
+        <li>Managed contracts and interface with outside vendors including but not limited to print, digital and signage vendors, marketing agencies and large scale sponsorship contracts.</li>
+        <li>Design a variety of materials for both internal and external marketing needs including but not limited to print materials (newsletters, direct mailers, etc.), web &amp; email graphics, motion graphics, videography, photography, basic front-end development support and ad hoc media requests.</li>
       </ul>
       <div class="header-container" data-aos="fade-up" data-aos-delay="400">
         <h4 class="title">Graphic Designer</h4>
@@ -1345,10 +690,11 @@
         <h5 class="dates">May 2015 - May 2018</h5>
       </div>
       <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Designed a variety of materials for nationwide properties including logos, billboards, t-shirts, web graphics, print materials, social media graphics, and more.</li>
-        <li>Created up to 200 unique marketing assets weekly.</li>
-        <li>Front runner in the creation of Snapchat filters company-wide bringing in millions of views to property events and overall property awareness.</li>
-        <li>Captured and edited photography for use on social media and marketing materials across all properties nationwide</li>
+        <li>Consistently the top producing designer in a high-volume setting in a variety of materials for nationwide properties including logos, apparel, web graphics, large-scale print materials, social media and more.</li>
+        <li>Front runner in creation of an award-winning social media marketing 
+          strategy bringing in millions of views to property events and overall 
+          property awareness. </li>
+        <li>Captured and edited photography for digital and printed marketing materials across properties nationwide.</li>
       </ul>
       <div class="header-container" data-aos="fade-up" data-aos-delay="400">
         <h4 class="title">Graphic Designer</h4>
@@ -1356,8 +702,7 @@
         <h5 class="dates">July 2013 - May 2015</h5>
       </div>
       <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Responsible for advertisement and campaign designs for many departments throughout NAU including EMSA Communications, Health Promotions, Athletics, Admissions, and others.</li>
-        <li>Created a variety of materials for department events including logos, flyers, social media graphics, brochures, newsletters, posters and various promo.</li>
+        <li>Designed multiple marketing materials for numerous departments throughout NAU including logos, print and web graphics and materials and various promotional items.</li>
         <li>Assisted in the interview process for additional design &amp; creative positions within the departments</li>
       </ul>
     </div>
@@ -1365,22 +710,19 @@
       <h3 class="text-box">Skills</h3>
     </div>
     <div class="skills-content-a" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title underline-a" style="margin-bottom: 10px;">Design <br>
-        Skills</h4>
+      <h4 class="title underline-a" style="margin-bottom: 10px;">Design &amp; Marketing</h4>
       <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Web Design</li>
         <li>Digital &amp; Print Design</li>
-        <li>Brand Identity</li>
-        <li>Illustration</li>
-        <li>UX/UI Design</li>
-        <li>Logo Creation</li>
-        <li>Photography</li>
+		  <li>Social Media</li>
+        <li>Logo Design</li>
+			<li>Brand Identity</li>
+		<li>UX &amp; UI Design</li>
+        <li>Photography</li><li>Videography</li>
         <li>Motion Graphics</li>
       </ul>
     </div>
     <div class="skills-content-b" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title underline-b" style="margin-bottom: 10px;">Software &amp; <br>
-        Applications</h4>
+      <h4 class="title underline-b" style="margin-bottom: 10px;">Software &amp; Applications</h4>
       <ul data-aos="fade-up" data-aos-delay="400">
         <li>Adobe Creative Products
           <ul style="padding: 10px 20px 0px;">
@@ -1391,36 +733,35 @@
             <li>After Effects</li>
             <li>Premiere Pro</li>
             <li>XD</li>
-            <li>Lightroom</li>
           </ul>
         </li>
         <li>Microsoft Office</li>
+		 <li>Google Drive</li>
       </ul>
     </div>
     <div class="skills-content-c" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title underline-c" style="margin-bottom: 10px;">Coding <br>
-        Languages</h4>
+      <h4 class="title underline-c" style="margin-bottom: 10px;">Languages &amp; Libraries</h4>
       <ul data-aos="fade-up" data-aos-delay="400">
         <li>HTML5</li>
         <li>CSS3</li>
+        <li>SASS</li>
         <li>Git</li>
         <li>Basic Javascript &amp; JQuery</li>
-        <li><b>Currently Learning:</b> Intermediate Javascript &amp; PHP</li>
+        <li><b>Currently Learning:</b> Intermediate Javascript</li>
       </ul>
     </div>
     <div class="edu-title">
       <h3 class="text-box" data-aos="fade-up" data-aos-delay="300">Education</h3>
     </div>
     <div class="edu-content" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title">Bachelor's Degree in Visual Communication | Emphasis in Graphic Design</h4>
-      <h5>Northern Arizona University | Cum Laude | 3.7 GPA | Dean’s List</h5>
+      <h4 class="title">Bachelor's Degree in Visual Communication &#124; Emphasis in Graphic Design</h4>
+      <h5>Northern Arizona University &#124; Cum Laude &#124; Dean’s List</h5>
       <br/>
       <h4 class="title">Associate's Degree in Liberal Arts</h4>
       <h5>Pima Community College</h5>
       <br/>
-      <h4 class="title">CURRENTLY PURSUING: <br/>
-        Master's Degree in Business Administration | Emphasis in Marketing</h4>
-      <h5>Southern New Hampshire University</h5>
+      <h4 class="title">Mastery Certificate in Instructional Design</h4>
+      <h5>Online Learning Consortium</h5>
     </div>
     <div class="awards-title">
       <h3 class="text-box" data-aos="fade-up" data-aos-delay="300">Awards</h3>
@@ -1440,7 +781,7 @@
       <h3 class="text-box" data-aos="fade-up" data-aos-delay="300">Volunteer</h3>
     </div>
     <div class="vol-content" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title">Creative Strategist | Video Production Director | Multimedia Designer</h4>
+      <h4 class="title">Creative Strategist&nbsp;&nbsp;&#124;&nbsp;&nbsp;Video Production Director&nbsp;&nbsp;&#124;&nbsp;&nbsp;Multimedia Designer</h4>
       <h5 class="title">Casas Church</h5>
       <ul>
         <li>Collaborate with Casas Staff in the creative development of elements within services</li>
@@ -1448,7 +789,8 @@
         <li>Create graphics and media for services to include, but not limited to, series images, bumper videos, social media graphics, large exterior banners and posters, &amp; LED Backdrops.</li>
       </ul>
     </div>
-  </div>    <div class="btn"><a class="custom-btn" href="https://www.dropbox.com/s/s5qcm75qo0dtarv/Resume%202021%20-New.pdf?dl=0" alt="Tanner Grammar Resume download" download target="_blank">Download Resume</a></div>
+  </div>
+  <div class="btn"><a class="custom-btn" href="https://drive.google.com/file/d/1AHwhFmotFRiGi5iGLTxDbd8qZbfTyOEv/view" alt="Tanner Grammar Resume download" download target="_blank">Download Resume</a></div>
 </div>
 <!--------------> 
 <!-- FOOTER AREA -->
@@ -1468,1483 +810,6 @@
 <!--------------> 
 <script type="text/javascript" src="https://code.jquery.com/jquery-3.3.1.min.js"></script> <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script> 
 <script type="text/javascript" src="js/site.js"></script><script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script> 
-<script>
-  AOS.init();
-</script>
-</body>
-</html>
-</head>
-<body>
-<!-- NAVIGATION --><!doctype html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<title>Tanner Grammar- Projects</title>
-<meta name="viewport" content="initial-scale=1.0, width=device-width" />
-<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
-<link rel="stylesheet" type="text/css" href="../html/css/global.css">
-<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-<script src="https://kit.fontawesome.com/c18752973f.js" crossorigin="anonymous"></script>
-</head>
-<body>
-<!-- NAVIGATION -->
-<div class="main-nav"  data-aos="fade-up" data-aos-delay="1200"> <img src="../html/images/Logo-dark.png" alt="Main Logo" id="nav-logo" onclick="navToggle(this)">
-  <div id="nav-container">
-    <ul id="nav">
-      <li class="project-link"><a href="#projects-area">Portfolio</a></li>
-      <li class="about-link"><a href="#about-area">About</a></li>
-      <li class="contact-link"><a href="#resume-area">Resume</a></li>
-      <li class="shop-link"><a href="https://www.redbubble.com/people/TGrammar/shop" target="_blank">Shop</a></li>
-    </ul>
-  </div>
-</div>
-<!--------------> 
-<!-- SITE LANDING  -->
-<div class="parallax">
-  <div class="selfImage"></div>
-  <div class="landing">
-    <div class="hello" data-aos="zoom-out-up" data-aos-delay="400">
-      <div class="word-wrap"> <img class="hello-color" src="../html/images/Hello.png" alt="Hello!">
-        <p>I'm Tanner and I</p>
-        <div class="inset-container">
-          <div class="rotate-container">
-            <div class="rotate-title">
-              <p>Create.</p>
-              <p>Game.</p>
-              <p>Travel.</p>
-              <p>Design.</p>
-              <p>Develop.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-      <a class="enter-btn" href="#projects-area" tabindex="1" title="site entry"></a> </div>
-  </div>
-</div>
-<!--------------> 
-<!-- PROJECTS  -->
-<div id="projects-area">
-  <h2>Portfolio</h2>
-  <div class="project-container">
-    <div class="project-filter">
-      <h3 onClick="displayFilter()">Filter</h3>
-      <div id="filter">
-        <ul>
-          <li>
-            <label for="check1">
-              <input type="checkbox" id="check1" name="check1" value="branding">
-              Branding &amp; Logos</label>
-          </li>
-          <li>
-            <label for="check2">
-              <input type="checkbox" id="check2" name="check2" value="web-design">
-              Web Design &amp; Development</label>
-          </li>
-          <li>
-            <label for="check3">
-              <input type="checkbox" id="check3" name="check3" value="posters">
-              Posters &amp; Prints</label>
-          </li>
-          <li>
-            <label for="check4">
-              <input type="checkbox" id="check4" name="check4" value="social-media">
-              Social Media</label>
-          </li>
-          <li>
-            <label for="check5">
-              <input type="checkbox" id="check5" name="check5" value="packaging">
-              Packaging</label>
-          </li>
-          <li>
-            <label for="check6">
-              <input type="checkbox" id="check6" name="check6" value="apparel">
-              Apparel</label>
-          </li>
-          <li>
-            <label for="check7">
-              <input type="checkbox" id="check7" name="check7" value="photography">
-              Photography</label>
-          </li>
-          <li>
-            <label for="check8">
-              <input type="checkbox" id="check8" name="check8" value="multimedia">
-              Other Media</label>
-          </li>
-        </ul>
-      </div>
-    </div>
-    <div class="project-grid-area">
-      <ul class="project-grid">
-        <li data-aos="flip-left" data-aos-delay="300" class="project multimedia"><a href="#ab" name="ab"> <img class="card-img" src="../html/images/Projects/Project Tiles/ab_full.png" alt=""/>
-          <div class="card-bg card-1"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding photography social-media multimedia posters web-design"><a href="#vantage-west" name="vantage-west"><img class="card-img" src="../html/images/Projects/Project Tiles/vantage-west_white.png" alt="">
-          <div class="card-bg card-2"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project posters"><a href="#wpa" name="wpa"><img class="card-img" src="../html/images/Projects/Project Tiles/deer_full.png" alt="">
-          <div class="card-bg card-3"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project web-design"><a href="#pima" name="pima"><img class="card-img" src="../html/images/Projects/Project Tiles/pima-full_white.png" alt="">
-          <div class="card-bg card-4"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding"><a href="#simpocracy" name="simpocracy"><img class="card-img" src="../html/images/Projects/Project Tiles/simpocracy.png" alt="">
-          <div class="card-bg card-5"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project social-media branding photography apparel"><a href="#amcampus" name="amcampus"><img class="card-img" src="../html/images/Projects/Project Tiles/acc_white.png" alt="">
-          <div class="card-bg card-6"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project posters"><a href="#starwars" name="starwars"><img class="card-img" src="../html/images/Projects/Project Tiles/wars1_full.png" alt="">
-          <div class="card-bg card-7"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding web-design"><a href="#own" name="own"><img class="card-img" src="../html/images/Projects/Project Tiles/own_full.png" alt="">
-          <div class="card-bg card-8"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding apparel"><a href="#odyssey" name="odyssey"><img class="card-img" src="../html/images/Projects/Project Tiles/odyssey_white.png" alt="">
-          <div class="card-bg card-9"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding"><a href="#dotucson" name="dotucson"><img class="card-img" src="../html/images/Projects/Project Tiles/do_full.png" alt="">
-          <div class="card-bg card-10"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding"><a href="#project520" name="project520"><img class="card-img" src="../html/images/Projects/Project Tiles/520_white.png" alt="">
-          <div class="card-bg card-11"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project packaging"><a href="#gentleman" name="gentleman"><img class="card-img" src="../html/images/Projects/Project Tiles/gentleman_white.png" alt="">
-          <div class="card-bg card-12"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project posters"><a href="#lowpoly1" name="lowpoly1"><img class="card-img"  src="../html/images/Projects/Project Tiles/opie_full.png" alt="">
-          <div class="card-bg card-13"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project posters multimedia"><a href="#casas" name="casas"><img class="card-img" src="../html/images/Projects/Project Tiles/casas_full.png" alt="">
-          <div class="card-bg card-14"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project web-design"><a href="#bpn" name="bpn"><img class="card-img" src="../html/images/Projects/Project Tiles/bpn_full.png" alt="">
-          <div class="card-bg card-15"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding"><a href="#wiseguy" name="wiseguy"><img class="card-img" src="../html/images/Projects/Project Tiles/wiseguy_white.png" alt="">
-          <div class="card-bg card-16"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding"><a href="#IA-logo" name="IA-logo"><img class="card-img" src="../html/images/Projects/Project Tiles/IA_white.png" alt="">
-          <div class="card-bg card-17"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project packaging"><a href="#aki" name="aki"><img class="card-img" src="../html/images/Projects/Project Tiles/aki_full.png" alt="">
-          <div class="card-bg card-18"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding"><a href="#airwave" name="airwave"><img class="card-img" src="../html/images/Projects/Project Tiles/airwave_white.png" alt="">
-          <div class="card-bg card-19"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project posters"><a href="#great-wave" name="great-wave"><img class="card-img" src="../html/images/Projects/Project Tiles/great-wave_full.png" alt="">
-          <div class="card-bg card-20"></div>
-          </a></li>
-      </ul>
-    </div>
-  </div>
-</div>
-<div id="project-highlight-area">
-  <div id="ab" class="project-highlight">
-    <h2>Antonio Brown Podcast</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Cover Design</li>
-          <li>Typography</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>Commissioned by Antonio Brown, Wide Receiver for the Tampa Bay Buccaneers. The cover was created to gain attraction to the podcast on all streaming platforms with a fresh modern look setting it apart from other podcasts and create serious engagement and attraction. Antonio Brown and producer, DJ Legato are illustrated in a minimal WPA type style that works with just the shadows cast across there face. The 'BOOMIN' typeface is custom type that gives a quick and aggressive movement look to it.</p>
-        </div>
-      </div>
-    </div>
-    <div class="project-highlight-img"> <img src="../html/images/Projects/Boomin Podcast/Boomin-Podcast-Cover.jpeg" alt="A Screenshot of Antonio Brown's Boomin Experience Podcast Cover" width="100%"></div>
-    <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
-  <div id="vantage-west" class="project-highlight">
-    <h2>Vantage West Credit Union</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Brand Identity</li>
-          <li>Creative Strategy</li>
-          <li>Design Material Creation</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>For two years, I spent my career as an in-house Multimedia Designer &amp; Creative Lead for Vantage West Credit Union.</p>
-          <p>As a part of my position, I created a multitude of different marketing materials including murals, print materials, and basic motion graphics. I was responsible for the <strong>Creative and Marketing Strategy</strong> as the <strong>Premier Lead Sponsor of Dusk Music Festival</strong> and the creative direction of the Super Saver Program, a child savings program redesign.</p>
-          <p>The visuals here are only a select few examples of the work I produced and directed in my time including recent mural installations (designed and commisoned by me in Vantage West's corporate building and North Stapley Branch), advertising motion graphics and marketing materials.</p>
-        </div>
-      </div>
-    </div>
-    <img src="../html/images/Projects/Vantage West" alt="" style="width: 100%; margin: 30px auto 0;">
-    <div class="project-highlight-img"> <img src="../html/images/Projects/Vantage West" alt="A Screenshot of Antonio Brown's Boomin Experience Podcast Cover" width="100%"> </div>
-    <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
-  <div id="wpa" class="project-highlight">
-    <h2>WPA Prints</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Poster Design</li>
-          <li>Print Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>Sudden inspiration sparked me to create these WPA style prints for my own enjoyment and peace. Once seen from others, I launched to my store and they are without a doubt my top seller.</p>
-          <p>Separated into multiple series of magestic wildlife, cities that I've called home and inspring landscapes, I created illustrated outlines and customized to my liking. I selected complementary natural color pallettes and fonts where appropriate. I hope in the future to launch these within a department store and am currently looking for a sponsor to do so.</p>
-        </div>
-      </div>
-      <div class="wpa-container">
-        <h4>Wildlife Series</h4>
-        <div class="three-column-container"><img src="../html/images/Projects/Nature/Bear.jpg" alt="WPA Styler image of Austin, Texas"> <img src="../html/images/Projects/Nature/Deer.jpg" alt=""> <img src="../html/images/Projects/Nature/wolf.jpg" alt=""> </div>
-        <h4>'Home' Series</h4>
-        <div class="four-column-container"> <img src="../html/images/Projects/Home/Austin.jpg" alt="WPA Style image of Austin, Texas"> <img src="../html/images/Projects/Home/Flagstaff.jpg" alt=""> <img src="../html/images/Projects/Home/Oro-Valley.jpg" alt=""><img src="../html/images/Projects/Home/Everest.png" alt=""> </div>
-        <h4>Swim, Bike, Run Series</h4>
-        <div class="three-column-container"><img src="../html/images/Projects/Swim Bike Run/Swim.jpg" alt="WPA Styler image of Austin, Texas"> <img src="../html/images/Projects/Swim Bike Run/Bike.jpg" alt=""> <img src="../html/images/Projects/Swim Bike Run/Run.jpg" alt=""> </div>
-      </div>
-    </div>
-  </div>
-  <div id="pima" class="project-highlight">
-    <h2>Pima Community College</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Brand Identity</li>
-          <li>Web Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <p>The past two years of my career, I have been with Pima Community College as an In-house Senior Web Designer.</p>
-        <p>I started by helping create a templating system for PimaOnline courses to allow instructors to select a variety of online course web designs to best fit their content. I was responsible for the overall design including front-end development. I then moved to Pima's web team doing large improvements to the <a href="https://www.pima.edu" target="_blank">Pima website</a>.</p>
-        <p>I have since fully designed and developed a <a href="https://www.pima.edu/faculty" target="_blank">Web Brand Guide</a>, a <a href="https://www.pima.edu/academics-programs/pimaonline/time-management.html" target="_blank">Time Management Calculator</a>, and many design improvements, icons and design guidance.</p>
-      </div>
-    </div>
-    <div class="project-highlight-img"> <img src="../html/images/Projects/Boomin Podcast/Boomin-Podcast-Cover.jpeg" alt="A Screenshot of Antonio Brown's Boomin Experience Podcast Cover" width="100%"></div>
-    <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
-  <div id="simpocracy" class="project-highlight">
-    <h2>Simpocracy</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Brand Identity</li>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>Originally starting from a podcast, Simpocracy's goal was looking to grow into a serious company to help create an easier way to understand the political world, educate americans about world and national politics and providing a bias-free news source. The project given was to build the company's brand identity including a logo creation to reflect the company's modern &amp; simplistic intentions and direction.</p>
-          <p>With their brand identity, they're goals were to seem sleek, confident and simplistic. Additionally, Simpocracy requested to continue the use a phoenix form the podcast cover as their mascot/brand to show that they 'rise above the noise' of bias in media and throughout the political world just as a phoenix rises from the ashes. This final mark uses negative space to create the phoenix and matches the slogan with the motion of the wing creating the viewer to rise up with it.</p>
-          <p>A color palette was created to accompany the mark. The use of purple, was a mix between republican red and democratic blue to continue the "unbias view" and we accompanied it with other bold colors, such as the gold, to represent strength.</p>
-          <p>The brand's typeface, Campton matches the overall simplicity of the company. It is a strong and clean san-serif that ties the brand together and gives a confidence to the company.</p>
-          <p>To accompany the brand identity, A set of icons and an 'un-bias' verification logo was also created to use on different stories that are primarily politically central.</p>
-        </div>
-      </div>
-    </div>
-    <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
-  <div id="amcampus" class="project-highlight">
-    <h2>American Campus Communities</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Brand Identity</li>
-          <li>Social Media Strategy</li>
-          <li>Design Material Creation</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>My time as an in-house designer at American Campus Communities was met with many exciting projects.</p>
-          <h4>Snapchat Filters</h4>
-          <p>When Snapchat introduced filters for the public, I immediately jumped on the idea. ACC was falling short in their social media presence and knowing the usage of snapchat in the college environment, I knew that the next step for us was to create filters for students to use at events and around the communities.</p>
-          <p>Part of the ACC brand is consistency through all of our markets and finding a way to brand our communities together within a market. With that in mind, I created a few templates for communities to use in single are joint market settings. I also created these filters with consistency between them in mind but also giving a little bit of creative freedom to call out different events or call outs.Our filters virtually cost us next to nothing and saw millions of views.</p>
-          <h4>Photography</h4>
-          <p>This is a short sample of some of the photography I have taken for multiple companies including Vantage West Credit Union and American Campus Communities. American Campus' internal social media catalogue is available for 200+ communities to use the photos on their Social Media pages to advertise for events, post about holidays, and much more.</p>
-          <h4>T-Shirt Designs</h4>
-			<p>One of my favorite things is custom T-shirt designs. We would make shirts for our communities that are somehow involved with the school, location or community but also make them exciting and enticing for students to pick up and wear around campus. Here are a few examples of some design I have recently created.</p>
-        </div>
-      </div>
-      <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
-  </div>
-  <div id="starwars" class="project-highlight">
-    <h2>The Wars Prints</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Print Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-          <p>My love for "the wars in the stars" inspired me to create some fun WPA style landscapes of my favorite movies (1, 2 &amp; 3 don't count - everyone knows that).</p><p>In each print, I tried to find a scene of the movie that really resonated with the overall storyline of the film. Much like my other WPA style prints, I only highlighted important features of each scene. </p>
-      </div>
-		<div class="wpa-container">
-			<h4>Swim, Bike, Run Series</h4>
-        <div class="two-column-container"><img src="../html/images/Projects/Star Wars/New-Hope.jpg" alt=""> <img src="../html/images/Projects/Star Wars/Empire-Strikes-Back.jpg" alt=""> <img src="../html/images/Projects/Star Wars/Empire-Strikes.jpg" alt=""> <img src="../html/images/Projects/Star Wars/Force-Awakens.jpg" alt=""></div>
-		</div>
-    </div>
-  </div>
-  <div id="own" class="project-highlight">
-    <h2>Our Worth Network</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Creative Strategy</li>
-          <li>Web Design</li>
-          <li>Brand Identity</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>Among the many stresses of the pandemic, we saw millions lose their jobs. With that many were on the look out for new work quickly. Our Worth Network, OWN, is a local start up attempting to find an opportunity to assist those looking for temporary or permanent "gigs" and vice versa. I was contracted out to help their team come up with a brand identity and web presence that would be sent to developers. *Since Employment Opportunities have been on the rise, OWN has since been on a hiatus.*</p>
-        </div>
-      </div>
-    </div>
-    <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
-  <div id="odyssey" class="project-highlight">
-    <h2>Odyssey Limited Wear</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Business Development</li>
-          <li>Creative Development</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-
-          <p>Odyssey Limited is a personal project I have been developing, looking to go live at the end of 2022. An apparel and community project, the goal is to give comfortable and trendy apparel to the public while giving back to areas that need most. Every item of apparel will have a portion of its proceeds donated to natural and wildlife charities.</p>
-      </div>
-    </div>
-  </div>
-  <div id="project520" class="project-highlight">
-    <h2>Project 520 Dance Studio</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>I was approached by the owner of this dance studio to help them come up with a distinguishable mark for their new up and coming small business. I wanted to provide something that was modern and clean and something that stood out from other dance studios. Most studios you see use a dancer in their logo but i felt that was too spot on and wanted something that expressed dance and movement. The flow of the numbers and the connection of the 2 to the 0 was inspired by just that.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="dotucson" class="project-highlight">
-    <h2>Do Tucson</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-			<li>Web Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>DoTucson is a web location to satisfy all your curiosities about what is going on in the city, local restaurants, hotels, and events as well as where to permanently stay if you are looking for a permanent stay.</p><p>I was approached by the client to develop their overall brand identity and UX/UI design to hand over to a developer.</p><p>After design of this mark and site, I was brought on to help as a freelance creative strategist and director as a larger design paradigm assisting with the design and development direction from an external design firm.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="gentleman" class="project-highlight">
-    <h2>The Gentleman's Collection</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>This Package is a mock up for a possible new underwear branding idea. The overall idea is to take the embarrassment out of buying underwear by creating a bold and discrete packaging, yet still building confidence in buying the underwear creating assurance in the customer that this is the right product to buy. This was a school project with the direction to redesign a product you can find in stores.</p><p>The overall design of the product was simple. I wanted to create a package that wasn't like the basic packaging for mens underwear but not to crazy to take away from the functionality. I decided the best way to do this was make a nice stiff packaging unlike most underwear packaging and insert a external cover flap that would easily give the "discreteness" wanted and also allow for more space to give information. I also decided to go with a very clean bold design that didn't distract the customer from the purpose of the product and also give them a feel that they were buying a higher quality product.</p><p>The idea started small. My main goal was to make buying underwear less embarrassing so I new the easy way to do that was to hide the underwear and also get rid of the male models on the front. I also found that guys don’t want to buy underwear that is colorful, usually. So taking away a lot of the color would be the next step.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="lowpoly1" class="project-highlight">
-    <h2>Low Poly Profiles and Prints</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>A passion of mine has been Low Poly Images and I have been contracted on multiple occasions to create some Profiles in the low poly style. Below is a few versions of these commisions.</p></div>       <div class="lowpoly-container">
-        <h4>Black and White Series</h4><div class="two-col">
-			<p>I go very minimal with the background and and it plays really well with the over all low poly look. The grayscale was something I really enjoyed working on and I believe added more to the low ploy effect of each piece. The single color triangle on each defines each character and adds feeling and moods to each piece. I also decided to take the low poly a step further and add "breaking" into each piece but I was very strategic on placement and how I wanted it to look. For instance Health Ledger's Joker had a lot of sporadic pieces flying out from his head. Its subtle but adds a lot more to each character and piece.</p></div>
-        <div class="series-container"> <img src="#" alt=""> <img src="#" alt=""> <img src="#" alt=""> </div>
-		  <h4>FoodMix Series</h4><p>Commissioned for a food marketing company called FoodMix as a part of a marketing campaign. Similar to the above, they enjoyed the broken look but wanted all color portraits</p>
-        <div class="series-container"> <img src="#" alt=""> <img src="#" alt=""> <img src="#" alt=""> </div>
-        <h4>Family Series</h4>
-        <div class="series-container"><p>This final series is a sample of where i started, without the fractured look for a personal project.</p> <img src="#" alt=""> <img src="#" alt=""> <img src="#" alt=""> </div>
-      </div>
-      </div>
-    </div>
-  </div>
-  <div id="casas" class="project-highlight">
-    <h2>Casas Church</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Print Design</li>
-		  <li>Media Design</li>
-		  <li>Large Format</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-          <p>I have had the opportunity to create a few designs for Casas Church on a large scale. With some branding updates, the Church needed some Large Format Designs created for their campus and also some video and media created for a largely advertised series held.</p><p> This is a collection of a few of the multimedia desigsn I've created for them.</p>
-      </div>
-    </div>
-  </div>
-  <div id="bpn" class="project-highlight">
-    <h2>BPN Supplements</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Web Graphic Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>Bare Performance Nutrition was looking for a new look to their outdated banners to grab more attraction and really come off the page. Their previous banners included an image of someone using the product but nothing about the product or what the product was and really made you have to look at what kind of product it was advertising. After looking at what other nutrition companies were doing and evaluating their products, I took their banners to the next level and made their products front and center. The information is clear and concise and helps the potential customer know what the product is and brings interest to find out more. </p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="wiseguy" class="project-highlight">
-    <h2>JT Wiseguy Media Group</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>This is a mark creation for a very talented videographer and photographer. The client wanted a lot of things to go into the design and I did my best to accommodate everything I could. It needed to have an edgy side for his fitness and musical side of his portfolio but also something a bit more light hearted for some landscape work and other ventures. He wanted a representation of a camera lens and flare in his logo which I used to wrap the main mark. The Final mark shows all the elements the client wanted.</p><p>It included a JT and a hidden W, which seconds as a mountain range; The camera lens which really attaches well to the JT Mark and even the W/Mountains with the camera flare looking like a sun/moon; as well as the edgy but light hearted overall feel. If you enjoyed the images more than the logo <i>(which I kind of hope you didn't)</i> you should check out some more of his stuff on Instagram <a href="../html/www.instagram.com/jtwiseguy" target="_blank">@jtwiseguy</a>.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="IA-logo" class="project-highlight">
-    <h2>IA Logo</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-          <p>I was contracted to created a mark for a small fitness clothing company and gym with the initials "IA", however after creation of the mark, communication unknowingly stopped and we never reconnected on the brand needs so this mark goes unused. However, I found it - and the client found it - strong and bold. It's versatile and edgy with a clean and modern approach.</p>
-      </div>
-    </div>
-  </div>
-  <div id="aki" class="project-highlight">
-    <h2>Aki Tea Packaging</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Package Design</li>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>Aki, meaning Autumn, is a faux Tea company and this was a package created for the tea brand. This was a school project with the direction to create a new food or beverage package that would appeal to consumers, be functional on shelves but also be something new and stand out from generic packaging.</p>
-          <p>The tea package opens in an accordion style and has individual packets to grab and go. The triangle style fresh and modern style package is stackable for storing easily. It gives off a feeling of origami, tying into the Japanese style.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="airwave" class="project-highlight">
-    <h2>Airwave Technologies</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-
-          <p>Airwave Technologies was a small business created to capture coast side drone footage of wind and wave surfers. I was contracted to created a mark, however shortly after creation, they pivoted with their small business into real estate drone footage so this mark goes unused and is for sale.</p>
-
-      </div>
-    </div>
-  </div>
-  <div id="great-wave" class="project-highlight">
-    <h2>The Great Wave Print</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Poster Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-      
-          <p>A personal love of mine is the "Great Wave of Kanagawa" by Hokusai. So much so that I've tattooed it on my body. I decided to illustrate it myself and create a version like it to be printed as a poster to display and this was the outcome.</p>
-       
-      </div>
-    </div>
-  </div>
-</div>
-<!--------------> 
-<!-- ABOUT  -->
-<div id="about-area">
-  <h2>About</h2>
-  <div id="about-container">
-    <div class="short-bio" data-aos="fade-up" data-aos-delay="300">
-      <h3>World Traveler, Football Fanatic <span class="script">&amp;</span> <br>
-        lover of all things food related.</h3>
-      <p>For more than 8 and a half years, I have been a creative in multiple design fields. Starting my career as a Graphic Designer turned Multimedia Designer, to now <strong>Web/Visual Designer</strong> and <strong>Creative Lead</strong>.</p>
-      <p>In my free time, I volunteer as a Tech Director &amp; Creative Strategist, enjoy playing guitar, video games and watching my Las Vegas Raiders or the newest Netflix series.</p>
-      <p>I spent most of my childhood overseas in Germany, Saudi Arabia and Australia, and moved to the United States living in Arizona and Texas. I always enjoy traveling to new and exciting places <em>&#40;as I'm constantly in search of the best tacos&#41;</em>.</p>
-      <p>A jack of all trades, I'm an eclectic personality with all kinds of interests and creativity. With skills in both basic <strong>front-end web development</strong>, <strong>creative project management</strong> and <strong>many design areas</strong>, I have the skill set to take <i>any area</i> to the next level.</p>
-      <p class="emphasis">Let's build something great together!</p>
-      <div class="about-contact">
-        <ul class="social-nav">
-          <li class="phone-link"><a href="tel:520-665-1085"><img src="../html/images/phone.png" alt="Phone Icon - Press to call"></a></li>
-          <li class="mail-link"><a href="mailto:Tanner@TannerGrammar.com" target="_blank"><img src="../html/images/mail.png" alt="Email Icon -Press to mail"></a></li>
-          <li class="li-link"><a href="https://www.linkedin.com/in/tgrammar/" target="_blank"><img src="../html/images/Social/li-2.png" alt="LinkedIn Icon"></a></li>
-          <li class="ig-link"><a href="https://www.instagram.com/tg_design/" target="_blank"><img src="../html/images/Social/ig-2.png" alt="Instagram Icon"></a></li>
-          <li class="fb-link"><a href="https://www.facebook.com/tgrammar" target="_blank"><img src="../html/images/Social/fb-2.png" alt="Facebook Icon"></a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="self-image" data-aos="fade-up" data-aos-delay="300"></div>
-  </div>
-</div>
-<!--------------> 
-<!-- RESUME -->
-<div id="resume-area">
-  <h2>Resume</h2>
-  <div id="resume-container">
-    <div class="exp-title" data-aos="fade-up" data-aos-delay="300">
-      <h3 class="text-box">Experience</h3>
-    </div>
-    <div class="exp-content">
-      <div class="header-container" data-aos="fade-up" data-aos-delay="400">
-        <h4 class="title">Senior Web Designer</h4>
-        <h5 class="location">Pima Community College</h5>
-        <h5 class="dates">December 2019 - Present</h5>
-      </div>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Provide technical assistance, visual leadership, and coding support ensuring quality end products.</li>
-        <li>Perform HTML/CSS and image updates to external and internal websites</li>
-        <li>Designed, coded and developed web pages for complex online courses using HTML/CSS, as well as basic JS/JQuery functions for interactivity and version control with GIT and BitBucket.</li>
-        <li>Development of webpage template library and control a custom built templating system for use across all courses throughout the college to develop consistency and ease of use.</li>
-        <li>Research, conceptualize, design and test new and engaging enhancements to websites on a consistent basis</li>
-      </ul>
-      <div class="header-container" data-aos="fade-up" data-aos-delay="400">
-        <h4 class="title">Multimedia Designer</h4>
-        <h5 class="location">Vantage West Credit Union</h5>
-        <h5 class="dates">May 2018 - December 2019</h5>
-      </div>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Design a variety of materials for both internal and external marketing needs including but not limited to print materials (newsletters, posters, direct mailers, etc.) web &amp; email graphics, animations, photography, and ad hoc media requests.</li>
-        <li>Provide creative direction into the development of marketing assets and campaigns</li>
-        <li>Hold contracts and interface with outside vendors including but not limited to print, marketing agencies and sign contractors.</li>
-        <li>Provide graphic and basic HTML/CSS coding assistance to team members for the development of marketing emails, web pages and social media.</li>
-      </ul>
-      <div class="header-container" data-aos="fade-up" data-aos-delay="400">
-        <h4 class="title">Graphic Designer</h4>
-        <h5 class="location">American Campus Communities</h5>
-        <h5 class="dates">May 2015 - May 2018</h5>
-      </div>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Designed a variety of materials for nationwide properties including logos, billboards, t-shirts, web graphics, print materials, social media graphics, and more.</li>
-        <li>Created up to 200 unique marketing assets weekly.</li>
-        <li>Front runner in the creation of Snapchat filters company-wide bringing in millions of views to property events and overall property awareness.</li>
-        <li>Captured and edited photography for use on social media and marketing materials across all properties nationwide</li>
-      </ul>
-      <div class="header-container" data-aos="fade-up" data-aos-delay="400">
-        <h4 class="title">Graphic Designer</h4>
-        <h5 class="location">Northern Arizona University</h5>
-        <h5 class="dates">July 2013 - May 2015</h5>
-      </div>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Responsible for advertisement and campaign designs for many departments throughout NAU including EMSA Communications, Health Promotions, Athletics, Admissions, and others.</li>
-        <li>Created a variety of materials for department events including logos, flyers, social media graphics, brochures, newsletters, posters and various promo.</li>
-        <li>Assisted in the interview process for additional design &amp; creative positions within the departments</li>
-      </ul>
-    </div>
-    <div class="skills-title" data-aos="fade-up" data-aos-delay="300">
-      <h3 class="text-box">Skills</h3>
-    </div>
-    <div class="skills-content-a" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title underline-a" style="margin-bottom: 10px;">Design <br>
-        Skills</h4>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Web Design</li>
-        <li>Digital &amp; Print Design</li>
-        <li>Brand Identity</li>
-        <li>Illustration</li>
-        <li>UX/UI Design</li>
-        <li>Logo Creation</li>
-        <li>Photography</li>
-        <li>Motion Graphics</li>
-      </ul>
-    </div>
-    <div class="skills-content-b" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title underline-b" style="margin-bottom: 10px;">Software &amp; <br>
-        Applications</h4>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Adobe Creative Products
-          <ul style="padding: 10px 20px 0px;">
-            <li>Illustrator</li>
-            <li>InDesign</li>
-            <li>PhotoShop</li>
-            <li>Dreamweaver</li>
-            <li>After Effects</li>
-            <li>Premiere Pro</li>
-            <li>XD</li>
-            <li>Lightroom</li>
-          </ul>
-        </li>
-        <li>Microsoft Office</li>
-      </ul>
-    </div>
-    <div class="skills-content-c" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title underline-c" style="margin-bottom: 10px;">Coding <br>
-        Languages</h4>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>HTML5</li>
-        <li>CSS3</li>
-        <li>Git</li>
-        <li>Basic Javascript &amp; JQuery</li>
-        <li><b>Currently Learning:</b> Intermediate Javascript &amp; PHP</li>
-      </ul>
-    </div>
-    <div class="edu-title">
-      <h3 class="text-box" data-aos="fade-up" data-aos-delay="300">Education</h3>
-    </div>
-    <div class="edu-content" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title">Bachelor's Degree in Visual Communication | Emphasis in Graphic Design</h4>
-      <h5>Northern Arizona University | Cum Laude | 3.7 GPA | Dean’s List</h5>
-      <br/>
-      <h4 class="title">Associate's Degree in Liberal Arts</h4>
-      <h5>Pima Community College</h5>
-      <br/>
-      <h4 class="title">CURRENTLY PURSUING: <br/>
-        Master's Degree in Business Administration | Emphasis in Marketing</h4>
-      <h5>Southern New Hampshire University</h5>
-    </div>
-    <div class="awards-title">
-      <h3 class="text-box" data-aos="fade-up" data-aos-delay="300">Awards</h3>
-    </div>
-    <div class="awards-content" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title">"Complete Campaign" Award</h4>
-      <h5>Marketing &amp; Business Development Council Diamond Awards</h5>
-      <p>Creation of Marketing Campaign, "Your Story, Our Story"</p>
-      <h4 class="title">"Social Media" Award</h4>
-      <h5>Marketing &amp; Business Development Council Diamond Awards</h5>
-      <p>Creation of Social Media Marketing Campaign</p>
-      <h4 class="title">TrailBlazer Award</h4>
-      <h5>American Campus Communities</h5>
-      <p>Introduction of Social Media Platform Marketing</p>
-    </div>
-    <div class="vol-title">
-      <h3 class="text-box" data-aos="fade-up" data-aos-delay="300">Volunteer</h3>
-    </div>
-    <div class="vol-content" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title">Creative Strategist | Video Production Director | Multimedia Designer</h4>
-      <h5 class="title">Casas Church</h5>
-      <ul>
-        <li>Collaborate with Casas Staff in the creative development of elements within services</li>
-        <li>Assist in live production of services to include directing full live camera team or assisting in the operation of cameras.</li>
-        <li>Create graphics and media for services to include, but not limited to, series images, bumper videos, social media graphics, large exterior banners and posters, &amp; LED Backdrops.</li>
-      </ul>
-    </div>
-  </div>    <div class="btn"><a class="custom-btn" href="https://www.dropbox.com/s/s5qcm75qo0dtarv/Resume%202021%20-New.pdf?dl=0" alt="Tanner Grammar Resume download" download target="_blank">Download Resume</a></div>
-</div>
-<!--------------> 
-<!-- FOOTER AREA -->
-<footer id="footer">
-  <div class="footer-legal">
-    <p class="copyright">© 2020 Tanner Grammar. All Rights Reserved</p>
-    <div class="hand-crafted">
-      <p>Handmade in Tucson, Arizona</p>
-      <span class="az-icon"></span></div>
-  </div>
-  <ul id="social-nav">
-    <li class="li-link"><a href="https://www.linkedin.com/in/tgrammar/" target="_blank"><img src="../html/images/Social/li-2.png" alt="LinkedIn Icon"></a></li>
-    <li class="ig-link"><a href="https://www.instagram.com/tg_design/" target="_blank"><img src="../html/images/Social/ig-2.png" alt="Instagram Icon"></a></li>
-    <li class="fb-link"><a href="https://www.facebook.com/tgrammar" target="_blank"><img src="../html/images/Social/fb-2.png" alt="Facebook Icon"></a></li>
-  </ul>
-</footer>
-<!--------------> 
-<script type="text/javascript" src="https://code.jquery.com/jquery-3.3.1.min.js"></script> <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script> 
-<script type="text/javascript" src="../html/js/site.js"></script><script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script> 
-<script>
-  AOS.init();
-</script>
-</body>
-</html>
-<div class="main-nav"  data-aos="fade-up" data-aos-delay="1200"> <img src="../images/Logo-dark.png" alt="Main Logo" id="nav-logo" onclick="navToggle(this)">
-  <div id="nav-container">
-    <ul id="nav">
-      <li class="project-link"><a href="#projects-area">Portfolio</a></li>
-      <li class="about-link"><a href="#about-area">About</a></li>
-      <li class="contact-link"><a href="#resume-area">Resume</a></li>
-      <li class="shop-link"><a href="https://www.redbubble.com/people/TGrammar/shop" target="_blank">Shop</a></li>
-    </ul>
-  </div>
-</div>
-<!--------------> 
-<!-- SITE LANDING  -->
-<div class="parallax">
-  <div class="selfImage"></div>
-  <div class="landing">
-    <div class="hello" data-aos="zoom-out-up" data-aos-delay="400">
-      <div class="word-wrap"> <img class="hello-color" src="../images/Hello.png" alt="Hello!">
-        <p>I'm Tanner and I</p>
-        <div class="inset-container">
-          <div class="rotate-container">
-            <div class="rotate-title">
-              <p>Create.</p>
-              <p>Game.</p>
-              <p>Travel.</p>
-              <p>Design.</p>
-              <p>Develop.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-      <a class="enter-btn" href="#projects-area" tabindex="1" title="site entry"></a> </div>
-  </div>
-</div>
-<!--------------> 
-<!-- PROJECTS  -->
-<div id="projects-area">
-  <h2>Portfolio</h2>
-  <div class="project-container">
-    <div class="project-filter">
-      <h3 onClick="displayFilter()">Filter</h3>
-      <div id="filter">
-        <ul>
-          <li>
-            <label for="check1">
-              <input type="checkbox" id="check1" name="check1" value="branding">
-              Branding &amp; Logos</label>
-          </li>
-          <li>
-            <label for="check2">
-              <input type="checkbox" id="check2" name="check2" value="web-design">
-              Web Design &amp; Development</label>
-          </li>
-          <li>
-            <label for="check3">
-              <input type="checkbox" id="check3" name="check3" value="posters">
-              Posters &amp; Prints</label>
-          </li>
-          <li>
-            <label for="check4">
-              <input type="checkbox" id="check4" name="check4" value="social-media">
-              Social Media</label>
-          </li>
-          <li>
-            <label for="check5">
-              <input type="checkbox" id="check5" name="check5" value="packaging">
-              Packaging</label>
-          </li>
-          <li>
-            <label for="check6">
-              <input type="checkbox" id="check6" name="check6" value="apparel">
-              Apparel</label>
-          </li>
-          <li>
-            <label for="check7">
-              <input type="checkbox" id="check7" name="check7" value="photography">
-              Photography</label>
-          </li>
-          <li>
-            <label for="check8">
-              <input type="checkbox" id="check8" name="check8" value="multimedia">
-              Other Media</label>
-          </li>
-        </ul>
-      </div>
-    </div>
-    <div class="project-grid-area">
-      <ul class="project-grid">
-        <li data-aos="flip-left" data-aos-delay="300" class="project multimedia"><a href="#ab" name="ab"> <img class="card-img" src="../images/Projects/Project Tiles/ab_full.png" alt=""/>
-          <div class="card-bg card-1"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding photography social-media multimedia posters web-design"><a href="#vantage-west" name="vantage-west"><img class="card-img" src="../images/Projects/Project Tiles/vantage-west_white.png" alt="">
-          <div class="card-bg card-2"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project posters"><a href="#wpa" name="wpa"><img class="card-img" src="../images/Projects/Project Tiles/deer_full.png" alt="">
-          <div class="card-bg card-3"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project web-design"><a href="#pima" name="pima"><img class="card-img" src="../images/Projects/Project Tiles/pima-full_white.png" alt="">
-          <div class="card-bg card-4"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding"><a href="#simpocracy" name="simpocracy"><img class="card-img" src="../images/Projects/Project Tiles/simpocracy.png" alt="">
-          <div class="card-bg card-5"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project social-media branding photography apparel"><a href="#amcampus" name="amcampus"><img class="card-img" src="../images/Projects/Project Tiles/acc_white.png" alt="">
-          <div class="card-bg card-6"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project posters"><a href="#starwars" name="starwars"><img class="card-img" src="../images/Projects/Project Tiles/wars1_full.png" alt="">
-          <div class="card-bg card-7"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding web-design"><a href="#own" name="own"><img class="card-img" src="../images/Projects/Project Tiles/own_full.png" alt="">
-          <div class="card-bg card-8"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding apparel"><a href="#odyssey" name="odyssey"><img class="card-img" src="../images/Projects/Project Tiles/odyssey_white.png" alt="">
-          <div class="card-bg card-9"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding"><a href="#dotucson" name="dotucson"><img class="card-img" src="../images/Projects/Project Tiles/do_full.png" alt="">
-          <div class="card-bg card-10"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding"><a href="#project520" name="project520"><img class="card-img" src="../images/Projects/Project Tiles/520_white.png" alt="">
-          <div class="card-bg card-11"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project packaging"><a href="#gentleman" name="gentleman"><img class="card-img" src="../images/Projects/Project Tiles/gentleman_white.png" alt="">
-          <div class="card-bg card-12"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project posters"><a href="#lowpoly1" name="lowpoly1"><img class="card-img"  src="../images/Projects/Project Tiles/opie_full.png" alt="">
-          <div class="card-bg card-13"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project posters multimedia"><a href="#casas" name="casas"><img class="card-img" src="../images/Projects/Project Tiles/casas_full.png" alt="">
-          <div class="card-bg card-14"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project web-design"><a href="#bpn" name="bpn"><img class="card-img" src="../images/Projects/Project Tiles/bpn_full.png" alt="">
-          <div class="card-bg card-15"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding"><a href="#wiseguy" name="wiseguy"><img class="card-img" src="../images/Projects/Project Tiles/wiseguy_white.png" alt="">
-          <div class="card-bg card-16"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding"><a href="#IA-logo" name="IA-logo"><img class="card-img" src="../images/Projects/Project Tiles/IA_white.png" alt="">
-          <div class="card-bg card-17"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project packaging"><a href="#aki" name="aki"><img class="card-img" src="../images/Projects/Project Tiles/aki_full.png" alt="">
-          <div class="card-bg card-18"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project branding"><a href="#airwave" name="airwave"><img class="card-img" src="../images/Projects/Project Tiles/airwave_white.png" alt="">
-          <div class="card-bg card-19"></div>
-          </a></li>
-        <li data-aos="flip-left" data-aos-delay="300" class="project posters"><a href="#great-wave" name="great-wave"><img class="card-img" src="../images/Projects/Project Tiles/great-wave_full.png" alt="">
-          <div class="card-bg card-20"></div>
-          </a></li>
-      </ul>
-    </div>
-  </div>
-</div>
-<div id="project-highlight-area">
-  <div id="ab" class="project-highlight">
-    <h2>Antonio Brown Podcast</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Cover Design</li>
-          <li>Typography</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>Commissioned by Antonio Brown, Wide Receiver for the Tampa Bay Buccaneers. The cover was created to gain attraction to the podcast on all streaming platforms with a fresh modern look setting it apart from other podcasts and create serious engagement and attraction. Antonio Brown and producer, DJ Legato are illustrated in a minimal WPA type style that works with just the shadows cast across there face. The 'BOOMIN' typeface is custom type that gives a quick and aggressive movement look to it.</p>
-        </div>
-      </div>
-    </div>
-    <div class="project-highlight-img"> <img src="../images/Projects/Boomin Podcast/Boomin-Podcast-Cover.jpeg" alt="A Screenshot of Antonio Brown's Boomin Experience Podcast Cover" width="100%"></div>
-    <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
-  <div id="vantage-west" class="project-highlight">
-    <h2>Vantage West Credit Union</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Brand Identity</li>
-          <li>Creative Strategy</li>
-          <li>Design Material Creation</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>For two years, I spent my career as an in-house Multimedia Designer &amp; Creative Lead for Vantage West Credit Union.</p>
-          <p>As a part of my position, I created a multitude of different marketing materials including murals, print materials, and basic motion graphics. I was responsible for the <strong>Creative and Marketing Strategy</strong> as the <strong>Premier Lead Sponsor of Dusk Music Festival</strong> and the creative direction of the Super Saver Program, a child savings program redesign.</p>
-          <p>The visuals here are only a select few examples of the work I produced and directed in my time including recent mural installations (designed and commisoned by me in Vantage West's corporate building and North Stapley Branch), advertising motion graphics and marketing materials.</p>
-        </div>
-      </div>
-    </div>
-    <img src="../images/Projects/Vantage West/" alt="" style="width: 100%; margin: 30px auto 0;">
-    <div class="project-highlight-img"> <img src="../images/Projects/Vantage West/" alt="A Screenshot of Antonio Brown's Boomin Experience Podcast Cover" width="100%"> </div>
-    <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
-  <div id="wpa" class="project-highlight">
-    <h2>WPA Prints</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Poster Design</li>
-          <li>Print Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>Sudden inspiration sparked me to create these WPA style prints for my own enjoyment and peace. Once seen from others, I launched to my store and they are without a doubt my top seller.</p>
-          <p>Separated into multiple series of magestic wildlife, cities that I've called home and inspring landscapes, I created illustrated outlines and customized to my liking. I selected complementary natural color pallettes and fonts where appropriate. I hope in the future to launch these within a department store and am currently looking for a sponsor to do so.</p>
-        </div>
-      </div>
-      <div class="wpa-container">
-        <h4>Wildlife Series</h4>
-        <div class="three-column-container"><img src="../images/Projects/Nature/Bear.jpg" alt="WPA Styler image of Austin, Texas"> <img src="../images/Projects/Nature/Deer.jpg" alt=""> <img src="../images/Projects/Nature/wolf.jpg" alt=""> </div>
-        <h4>'Home' Series</h4>
-        <div class="four-column-container"> <img src="../images/Projects/Home/Austin.jpg" alt="WPA Style image of Austin, Texas"> <img src="../images/Projects/Home/Flagstaff.jpg" alt=""> <img src="../images/Projects/Home/Oro-Valley.jpg" alt=""><img src="../images/Projects/Home/Everest.png" alt=""> </div>
-        <h4>Swim, Bike, Run Series</h4>
-        <div class="three-column-container"><img src="../images/Projects/Swim Bike Run/Swim.jpg" alt="WPA Styler image of Austin, Texas"> <img src="../images/Projects/Swim Bike Run/Bike.jpg" alt=""> <img src="../images/Projects/Swim Bike Run/Run.jpg" alt=""> </div>
-      </div>
-    </div>
-  </div>
-  <div id="pima" class="project-highlight">
-    <h2>Pima Community College</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Brand Identity</li>
-          <li>Web Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <p>The past two years of my career, I have been with Pima Community College as an In-house Senior Web Designer.</p>
-        <p>I started by helping create a templating system for PimaOnline courses to allow instructors to select a variety of online course web designs to best fit their content. I was responsible for the overall design including front-end development. I then moved to Pima's web team doing large improvements to the <a href="https://www.pima.edu" target="_blank">Pima website</a>.</p>
-        <p>I have since fully designed and developed a <a href="https://www.pima.edu/faculty" target="_blank">Web Brand Guide</a>, a <a href="https://www.pima.edu/academics-programs/pimaonline/time-management.html" target="_blank">Time Management Calculator</a>, and many design improvements, icons and design guidance.</p>
-      </div>
-    </div>
-    <div class="project-highlight-img"> <img src="../images/Projects/Boomin Podcast/Boomin-Podcast-Cover.jpeg" alt="A Screenshot of Antonio Brown's Boomin Experience Podcast Cover" width="100%"></div>
-    <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
-  <div id="simpocracy" class="project-highlight">
-    <h2>Simpocracy</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Brand Identity</li>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>Originally starting from a podcast, Simpocracy's goal was looking to grow into a serious company to help create an easier way to understand the political world, educate americans about world and national politics and providing a bias-free news source. The project given was to build the company's brand identity including a logo creation to reflect the company's modern &amp; simplistic intentions and direction.</p>
-          <p>With their brand identity, they're goals were to seem sleek, confident and simplistic. Additionally, Simpocracy requested to continue the use a phoenix form the podcast cover as their mascot/brand to show that they 'rise above the noise' of bias in media and throughout the political world just as a phoenix rises from the ashes. This final mark uses negative space to create the phoenix and matches the slogan with the motion of the wing creating the viewer to rise up with it.</p>
-          <p>A color palette was created to accompany the mark. The use of purple, was a mix between republican red and democratic blue to continue the "unbias view" and we accompanied it with other bold colors, such as the gold, to represent strength.</p>
-          <p>The brand's typeface, Campton matches the overall simplicity of the company. It is a strong and clean san-serif that ties the brand together and gives a confidence to the company.</p>
-          <p>To accompany the brand identity, A set of icons and an 'un-bias' verification logo was also created to use on different stories that are primarily politically central.</p>
-        </div>
-      </div>
-    </div>
-    <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
-  <div id="amcampus" class="project-highlight">
-    <h2>American Campus Communities</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Brand Identity</li>
-          <li>Social Media Strategy</li>
-          <li>Design Material Creation</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>My time as an in-house designer at American Campus Communities was met with many exciting projects.</p>
-          <h4>Snapchat Filters</h4>
-          <p>When Snapchat introduced filters for the public, I immediately jumped on the idea. ACC was falling short in their social media presence and knowing the usage of snapchat in the college environment, I knew that the next step for us was to create filters for students to use at events and around the communities.</p>
-          <p>Part of the ACC brand is consistency through all of our markets and finding a way to brand our communities together within a market. With that in mind, I created a few templates for communities to use in single are joint market settings. I also created these filters with consistency between them in mind but also giving a little bit of creative freedom to call out different events or call outs.Our filters virtually cost us next to nothing and saw millions of views.</p>
-          <h4>Photography</h4>
-          <p>This is a short sample of some of the photography I have taken for multiple companies including Vantage West Credit Union and American Campus Communities. American Campus' internal social media catalogue is available for 200+ communities to use the photos on their Social Media pages to advertise for events, post about holidays, and much more.</p>
-          <h4>T-Shirt Designs</h4>
-			<p>One of my favorite things is custom T-shirt designs. We would make shirts for our communities that are somehow involved with the school, location or community but also make them exciting and enticing for students to pick up and wear around campus. Here are a few examples of some design I have recently created.</p>
-        </div>
-      </div>
-      <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
-  </div>
-  <div id="starwars" class="project-highlight">
-    <h2>The Wars Prints</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Print Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-          <p>My love for "the wars in the stars" inspired me to create some fun WPA style landscapes of my favorite movies (1, 2 &amp; 3 don't count - everyone knows that).</p><p>In each print, I tried to find a scene of the movie that really resonated with the overall storyline of the film. Much like my other WPA style prints, I only highlighted important features of each scene. </p>
-      </div>
-		<div class="wpa-container">
-			<h4>Swim, Bike, Run Series</h4>
-        <div class="two-column-container"><img src="../images/Projects/Star Wars/New-Hope.jpg" alt=""> <img src="../images/Projects/Star Wars/Empire-Strikes-Back.jpg" alt=""> <img src="../images/Projects/Star Wars/Empire-Strikes.jpg" alt=""> <img src="../images/Projects/Star Wars/Force-Awakens.jpg" alt=""></div>
-		</div>
-    </div>
-  </div>
-  <div id="own" class="project-highlight">
-    <h2>Our Worth Network</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Creative Strategy</li>
-          <li>Web Design</li>
-          <li>Brand Identity</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>Among the many stresses of the pandemic, we saw millions lose their jobs. With that many were on the look out for new work quickly. Our Worth Network, OWN, is a local start up attempting to find an opportunity to assist those looking for temporary or permanent "gigs" and vice versa. I was contracted out to help their team come up with a brand identity and web presence that would be sent to developers. *Since Employment Opportunities have been on the rise, OWN has since been on a hiatus.*</p>
-        </div>
-      </div>
-    </div>
-    <a class="back-btn" href="#projects-area">Back to Projects</a> </div>
-  <div id="odyssey" class="project-highlight">
-    <h2>Odyssey Limited Wear</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Business Development</li>
-          <li>Creative Development</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-
-          <p>Odyssey Limited is a personal project I have been developing, looking to go live at the end of 2022. An apparel and community project, the goal is to give comfortable and trendy apparel to the public while giving back to areas that need most. Every item of apparel will have a portion of its proceeds donated to natural and wildlife charities.</p>
-      </div>
-    </div>
-  </div>
-  <div id="project520" class="project-highlight">
-    <h2>Project 520 Dance Studio</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>I was approached by the owner of this dance studio to help them come up with a distinguishable mark for their new up and coming small business. I wanted to provide something that was modern and clean and something that stood out from other dance studios. Most studios you see use a dancer in their logo but i felt that was too spot on and wanted something that expressed dance and movement. The flow of the numbers and the connection of the 2 to the 0 was inspired by just that.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="dotucson" class="project-highlight">
-    <h2>Do Tucson</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-			<li>Web Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>DoTucson is a web location to satisfy all your curiosities about what is going on in the city, local restaurants, hotels, and events as well as where to permanently stay if you are looking for a permanent stay.</p><p>I was approached by the client to develop their overall brand identity and UX/UI design to hand over to a developer.</p><p>After design of this mark and site, I was brought on to help as a freelance creative strategist and director as a larger design paradigm assisting with the design and development direction from an external design firm.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="gentleman" class="project-highlight">
-    <h2>The Gentleman's Collection</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>This Package is a mock up for a possible new underwear branding idea. The overall idea is to take the embarrassment out of buying underwear by creating a bold and discrete packaging, yet still building confidence in buying the underwear creating assurance in the customer that this is the right product to buy. This was a school project with the direction to redesign a product you can find in stores.</p><p>The overall design of the product was simple. I wanted to create a package that wasn't like the basic packaging for mens underwear but not to crazy to take away from the functionality. I decided the best way to do this was make a nice stiff packaging unlike most underwear packaging and insert a external cover flap that would easily give the "discreteness" wanted and also allow for more space to give information. I also decided to go with a very clean bold design that didn't distract the customer from the purpose of the product and also give them a feel that they were buying a higher quality product.</p><p>The idea started small. My main goal was to make buying underwear less embarrassing so I new the easy way to do that was to hide the underwear and also get rid of the male models on the front. I also found that guys don’t want to buy underwear that is colorful, usually. So taking away a lot of the color would be the next step.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="lowpoly1" class="project-highlight">
-    <h2>Low Poly Profiles and Prints</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>A passion of mine has been Low Poly Images and I have been contracted on multiple occasions to create some Profiles in the low poly style. Below is a few versions of these commisions.</p></div>       <div class="lowpoly-container">
-        <h4>Black and White Series</h4><div class="two-col">
-			<p>I go very minimal with the background and and it plays really well with the over all low poly look. The grayscale was something I really enjoyed working on and I believe added more to the low ploy effect of each piece. The single color triangle on each defines each character and adds feeling and moods to each piece. I also decided to take the low poly a step further and add "breaking" into each piece but I was very strategic on placement and how I wanted it to look. For instance Health Ledger's Joker had a lot of sporadic pieces flying out from his head. Its subtle but adds a lot more to each character and piece.</p></div>
-        <div class="series-container"> <img src="#" alt=""> <img src="#" alt=""> <img src="#" alt=""> </div>
-		  <h4>FoodMix Series</h4><p>Commissioned for a food marketing company called FoodMix as a part of a marketing campaign. Similar to the above, they enjoyed the broken look but wanted all color portraits</p>
-        <div class="series-container"> <img src="#" alt=""> <img src="#" alt=""> <img src="#" alt=""> </div>
-        <h4>Family Series</h4>
-        <div class="series-container"><p>This final series is a sample of where i started, without the fractured look for a personal project.</p> <img src="#" alt=""> <img src="#" alt=""> <img src="#" alt=""> </div>
-      </div>
-      </div>
-    </div>
-  </div>
-  <div id="casas" class="project-highlight">
-    <h2>Casas Church</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Print Design</li>
-		  <li>Media Design</li>
-		  <li>Large Format</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-          <p>I have had the opportunity to create a few designs for Casas Church on a large scale. With some branding updates, the Church needed some Large Format Designs created for their campus and also some video and media created for a largely advertised series held.</p><p> This is a collection of a few of the multimedia desigsn I've created for them.</p>
-      </div>
-    </div>
-  </div>
-  <div id="bpn" class="project-highlight">
-    <h2>BPN Supplements</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Web Graphic Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>Bare Performance Nutrition was looking for a new look to their outdated banners to grab more attraction and really come off the page. Their previous banners included an image of someone using the product but nothing about the product or what the product was and really made you have to look at what kind of product it was advertising. After looking at what other nutrition companies were doing and evaluating their products, I took their banners to the next level and made their products front and center. The information is clear and concise and helps the potential customer know what the product is and brings interest to find out more. </p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="wiseguy" class="project-highlight">
-    <h2>JT Wiseguy Media Group</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>This is a mark creation for a very talented videographer and photographer. The client wanted a lot of things to go into the design and I did my best to accommodate everything I could. It needed to have an edgy side for his fitness and musical side of his portfolio but also something a bit more light hearted for some landscape work and other ventures. He wanted a representation of a camera lens and flare in his logo which I used to wrap the main mark. The Final mark shows all the elements the client wanted.</p><p>It included a JT and a hidden W, which seconds as a mountain range; The camera lens which really attaches well to the JT Mark and even the W/Mountains with the camera flare looking like a sun/moon; as well as the edgy but light hearted overall feel. If you enjoyed the images more than the logo <i>(which I kind of hope you didn't)</i> you should check out some more of his stuff on Instagram <a href="www.instagram.com/jtwiseguy" target="_blank">@jtwiseguy</a>.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="IA-logo" class="project-highlight">
-    <h2>IA Logo</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-          <p>I was contracted to created a mark for a small fitness clothing company and gym with the initials "IA", however after creation of the mark, communication unknowingly stopped and we never reconnected on the brand needs so this mark goes unused. However, I found it - and the client found it - strong and bold. It's versatile and edgy with a clean and modern approach.</p>
-      </div>
-    </div>
-  </div>
-  <div id="aki" class="project-highlight">
-    <h2>Aki Tea Packaging</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Package Design</li>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-        <div class="two-col">
-          <p>Aki, meaning Autumn, is a faux Tea company and this was a package created for the tea brand. This was a school project with the direction to create a new food or beverage package that would appeal to consumers, be functional on shelves but also be something new and stand out from generic packaging.</p>
-          <p>The tea package opens in an accordion style and has individual packets to grab and go. The triangle style fresh and modern style package is stackable for storing easily. It gives off a feeling of origami, tying into the Japanese style.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="airwave" class="project-highlight">
-    <h2>Airwave Technologies</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Logo Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-
-          <p>Airwave Technologies was a small business created to capture coast side drone footage of wind and wave surfers. I was contracted to created a mark, however shortly after creation, they pivoted with their small business into real estate drone footage so this mark goes unused and is for sale.</p>
-
-      </div>
-    </div>
-  </div>
-  <div id="great-wave" class="project-highlight">
-    <h2>The Great Wave Print</h2>
-    <div class="project-highlight-grid">
-      <div class="scope-col">
-        <h3>Scope</h3>
-        <ul>
-          <li>Poster Design</li>
-        </ul>
-      </div>
-      <div class="summary-col">
-        <h3>Summary</h3>
-      
-          <p>A personal love of mine is the "Great Wave of Kanagawa" by Hokusai. So much so that I've tattooed it on my body. I decided to illustrate it myself and create a version like it to be printed as a poster to display and this was the outcome.</p>
-       
-      </div>
-    </div>
-  </div>
-</div>
-<!--------------> 
-<!-- ABOUT  -->
-<div id="about-area">
-  <h2>About</h2>
-  <div id="about-container">
-    <div class="short-bio" data-aos="fade-up" data-aos-delay="300">
-      <h3>World Traveler, Football Fanatic <span class="script">&amp;</span> <br>
-        lover of all things food related.</h3>
-      <p>For more than 8 and a half years, I have been a creative in multiple design fields. Starting my career as a Graphic Designer turned Multimedia Designer, to now <strong>Web/Visual Designer</strong> and <strong>Creative Lead</strong>.</p>
-      <p>In my free time, I volunteer as a Tech Director &amp; Creative Strategist, enjoy playing guitar, video games and watching my Las Vegas Raiders or the newest Netflix series.</p>
-      <p>I spent most of my childhood overseas in Germany, Saudi Arabia and Australia, and moved to the United States living in Arizona and Texas. I always enjoy traveling to new and exciting places <em>&#40;as I'm constantly in search of the best tacos&#41;</em>.</p>
-      <p>A jack of all trades, I'm an eclectic personality with all kinds of interests and creativity. With skills in both basic <strong>front-end web development</strong>, <strong>creative project management</strong> and <strong>many design areas</strong>, I have the skill set to take <i>any area</i> to the next level.</p>
-      <p class="emphasis">Let's build something great together!</p>
-      <div class="about-contact">
-        <ul class="social-nav">
-          <li class="phone-link"><a href="tel:520-665-1085"><img src="../images/phone.png" alt="Phone Icon - Press to call"></a></li>
-          <li class="mail-link"><a href="mailto:Tanner@TannerGrammar.com" target="_blank"><img src="../images/mail.png" alt="Email Icon -Press to mail"></a></li>
-          <li class="li-link"><a href="https://www.linkedin.com/in/tgrammar/" target="_blank"><img src="../images/Social/li-2.png" alt="LinkedIn Icon"></a></li>
-          <li class="ig-link"><a href="https://www.instagram.com/tg_design/" target="_blank"><img src="../images/Social/ig-2.png" alt="Instagram Icon"></a></li>
-          <li class="fb-link"><a href="https://www.facebook.com/tgrammar" target="_blank"><img src="../images/Social/fb-2.png" alt="Facebook Icon"></a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="self-image" data-aos="fade-up" data-aos-delay="300"></div>
-  </div>
-</div>
-<!--------------> 
-<!-- RESUME -->
-<div id="resume-area">
-  <h2>Resume</h2>
-  <div id="resume-container">
-    <div class="exp-title" data-aos="fade-up" data-aos-delay="300">
-      <h3 class="text-box">Experience</h3>
-    </div>
-    <div class="exp-content">
-      <div class="header-container" data-aos="fade-up" data-aos-delay="400">
-        <h4 class="title">Senior Web Designer</h4>
-        <h5 class="location">Pima Community College</h5>
-        <h5 class="dates">December 2019 - Present</h5>
-      </div>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Provide technical assistance, visual leadership, and coding support ensuring quality end products.</li>
-        <li>Perform HTML/CSS and image updates to external and internal websites</li>
-        <li>Designed, coded and developed web pages for complex online courses using HTML/CSS, as well as basic JS/JQuery functions for interactivity and version control with GIT and BitBucket.</li>
-        <li>Development of webpage template library and control a custom built templating system for use across all courses throughout the college to develop consistency and ease of use.</li>
-        <li>Research, conceptualize, design and test new and engaging enhancements to websites on a consistent basis</li>
-      </ul>
-      <div class="header-container" data-aos="fade-up" data-aos-delay="400">
-        <h4 class="title">Multimedia Designer</h4>
-        <h5 class="location">Vantage West Credit Union</h5>
-        <h5 class="dates">May 2018 - December 2019</h5>
-      </div>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Design a variety of materials for both internal and external marketing needs including but not limited to print materials (newsletters, posters, direct mailers, etc.) web &amp; email graphics, animations, photography, and ad hoc media requests.</li>
-        <li>Provide creative direction into the development of marketing assets and campaigns</li>
-        <li>Hold contracts and interface with outside vendors including but not limited to print, marketing agencies and sign contractors.</li>
-        <li>Provide graphic and basic HTML/CSS coding assistance to team members for the development of marketing emails, web pages and social media.</li>
-      </ul>
-      <div class="header-container" data-aos="fade-up" data-aos-delay="400">
-        <h4 class="title">Graphic Designer</h4>
-        <h5 class="location">American Campus Communities</h5>
-        <h5 class="dates">May 2015 - May 2018</h5>
-      </div>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Designed a variety of materials for nationwide properties including logos, billboards, t-shirts, web graphics, print materials, social media graphics, and more.</li>
-        <li>Created up to 200 unique marketing assets weekly.</li>
-        <li>Front runner in the creation of Snapchat filters company-wide bringing in millions of views to property events and overall property awareness.</li>
-        <li>Captured and edited photography for use on social media and marketing materials across all properties nationwide</li>
-      </ul>
-      <div class="header-container" data-aos="fade-up" data-aos-delay="400">
-        <h4 class="title">Graphic Designer</h4>
-        <h5 class="location">Northern Arizona University</h5>
-        <h5 class="dates">July 2013 - May 2015</h5>
-      </div>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Responsible for advertisement and campaign designs for many departments throughout NAU including EMSA Communications, Health Promotions, Athletics, Admissions, and others.</li>
-        <li>Created a variety of materials for department events including logos, flyers, social media graphics, brochures, newsletters, posters and various promo.</li>
-        <li>Assisted in the interview process for additional design &amp; creative positions within the departments</li>
-      </ul>
-    </div>
-    <div class="skills-title" data-aos="fade-up" data-aos-delay="300">
-      <h3 class="text-box">Skills</h3>
-    </div>
-    <div class="skills-content-a" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title underline-a" style="margin-bottom: 10px;">Design <br>
-        Skills</h4>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Web Design</li>
-        <li>Digital &amp; Print Design</li>
-        <li>Brand Identity</li>
-        <li>Illustration</li>
-        <li>UX/UI Design</li>
-        <li>Logo Creation</li>
-        <li>Photography</li>
-        <li>Motion Graphics</li>
-      </ul>
-    </div>
-    <div class="skills-content-b" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title underline-b" style="margin-bottom: 10px;">Software &amp; <br>
-        Applications</h4>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>Adobe Creative Products
-          <ul style="padding: 10px 20px 0px;">
-            <li>Illustrator</li>
-            <li>InDesign</li>
-            <li>PhotoShop</li>
-            <li>Dreamweaver</li>
-            <li>After Effects</li>
-            <li>Premiere Pro</li>
-            <li>XD</li>
-            <li>Lightroom</li>
-          </ul>
-        </li>
-        <li>Microsoft Office</li>
-      </ul>
-    </div>
-    <div class="skills-content-c" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title underline-c" style="margin-bottom: 10px;">Coding <br>
-        Languages</h4>
-      <ul data-aos="fade-up" data-aos-delay="400">
-        <li>HTML5</li>
-        <li>CSS3</li>
-        <li>Git</li>
-        <li>Basic Javascript &amp; JQuery</li>
-        <li><b>Currently Learning:</b> Intermediate Javascript &amp; PHP</li>
-      </ul>
-    </div>
-    <div class="edu-title">
-      <h3 class="text-box" data-aos="fade-up" data-aos-delay="300">Education</h3>
-    </div>
-    <div class="edu-content" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title">Bachelor's Degree in Visual Communication | Emphasis in Graphic Design</h4>
-      <h5>Northern Arizona University | Cum Laude | 3.7 GPA | Dean’s List</h5>
-      <br/>
-      <h4 class="title">Associate's Degree in Liberal Arts</h4>
-      <h5>Pima Community College</h5>
-      <br/>
-      <h4 class="title">CURRENTLY PURSUING: <br/>
-        Master's Degree in Business Administration | Emphasis in Marketing</h4>
-      <h5>Southern New Hampshire University</h5>
-    </div>
-    <div class="awards-title">
-      <h3 class="text-box" data-aos="fade-up" data-aos-delay="300">Awards</h3>
-    </div>
-    <div class="awards-content" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title">"Complete Campaign" Award</h4>
-      <h5>Marketing &amp; Business Development Council Diamond Awards</h5>
-      <p>Creation of Marketing Campaign, "Your Story, Our Story"</p>
-      <h4 class="title">"Social Media" Award</h4>
-      <h5>Marketing &amp; Business Development Council Diamond Awards</h5>
-      <p>Creation of Social Media Marketing Campaign</p>
-      <h4 class="title">TrailBlazer Award</h4>
-      <h5>American Campus Communities</h5>
-      <p>Introduction of Social Media Platform Marketing</p>
-    </div>
-    <div class="vol-title">
-      <h3 class="text-box" data-aos="fade-up" data-aos-delay="300">Volunteer</h3>
-    </div>
-    <div class="vol-content" data-aos="fade-up" data-aos-delay="400">
-      <h4 class="title">Creative Strategist | Video Production Director | Multimedia Designer</h4>
-      <h5 class="title">Casas Church</h5>
-      <ul>
-        <li>Collaborate with Casas Staff in the creative development of elements within services</li>
-        <li>Assist in live production of services to include directing full live camera team or assisting in the operation of cameras.</li>
-        <li>Create graphics and media for services to include, but not limited to, series images, bumper videos, social media graphics, large exterior banners and posters, &amp; LED Backdrops.</li>
-      </ul>
-    </div>
-  </div>    <div class="btn"><a class="custom-btn" href="https://www.dropbox.com/s/s5qcm75qo0dtarv/Resume%202021%20-New.pdf?dl=0" alt="Tanner Grammar Resume download" download target="_blank">Download Resume</a></div>
-</div>
-<!--------------> 
-<!-- FOOTER AREA -->
-<footer id="footer">
-  <div class="footer-legal">
-    <p class="copyright">© 2020 Tanner Grammar. All Rights Reserved</p>
-    <div class="hand-crafted">
-      <p>Handmade in Tucson, Arizona</p>
-      <span class="az-icon"></span></div>
-  </div>
-  <ul id="social-nav">
-    <li class="li-link"><a href="https://www.linkedin.com/in/tgrammar/" target="_blank"><img src="../images/Social/li-2.png" alt="LinkedIn Icon"></a></li>
-    <li class="ig-link"><a href="https://www.instagram.com/tg_design/" target="_blank"><img src="../images/Social/ig-2.png" alt="Instagram Icon"></a></li>
-    <li class="fb-link"><a href="https://www.facebook.com/tgrammar" target="_blank"><img src="../images/Social/fb-2.png" alt="Facebook Icon"></a></li>
-  </ul>
-</footer>
-<!--------------> 
-<script type="text/javascript" src="https://code.jquery.com/jquery-3.3.1.min.js"></script> <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script> 
-<script type="text/javascript" src="/js/site.js"></script><script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script> 
 <script>
   AOS.init();
 </script>
