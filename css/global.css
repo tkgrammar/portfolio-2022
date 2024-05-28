@@ -96,8 +96,8 @@ a:hover {
   background-size: cover;
 }
 .selfImage {
-  background-image: url("../images/tanner-1.png");
-  background-position: center;
+  background-image: url("../images/tanner-mobile.png");
+  background-position: top;
   background-repeat: no-repeat;
   height: 90vh;
   width: 84vw;
