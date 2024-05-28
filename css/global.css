@@ -172,25 +172,6 @@ a:hover {
   animation-timing-function: ease-in-out;
   position: relative;
 }
-.enter-btn {
-  content: url(../images/arrow.png);
-  width: 40px;
-  grid-area: enter-btn;
-  margin: 0 auto;
-}
-.enter-btn:hover {
-  content: url("../images/arrow-hover.png");
-}
-/*
-.videoWrapper video {
-  object-fit: cover;
-  position: relative;
-  left: 50%;
-  transform: translateX(-50%);
-  height: 100%;
-  width: 100%;
-}
-*/
 /*---------------------------*/
 /*NAVIGATION AREA ----------*/
 .main-nav {
@@ -958,7 +939,13 @@ a.back-btn {
     margin-bottom: 12vw;
   }
   .enter-btn {
+    content: url(../images/arrow.png);
     width: 60px;
+    grid-area: enter-btn;
+    margin: 0 auto;
+  }
+  .enter-btn:hover {
+    content: url("../images/arrow-hover.png");
   }
   .rotate-container {
     height: 75%;
