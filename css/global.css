@@ -194,20 +194,20 @@ a:hover {
 /*---------------------------*/
 /*NAVIGATION AREA ----------*/
 .main-nav {
- background-color: rgba(34, 240, 163, 1);
-    border-radius: 10px 0px 0px 10px;
-     display: none;    
-    box-shadow: 0 2px 2.2px rgba(0, 0, 0, 0.02), 0 6.7px 5.3px rgba(0, 0, 0, 0.04), 0 12.5px 10px rgba(0, 0, 0, 0.08), 0 22.3px 17.9px rgba(0, 0, 0, 0.1);
-    /*  filter: drop-shadow(4px 6px 1px rgba(0, 0, 0, .3));*/
-    grid-area: nav-area;
-    grid-template-areas: "logo""nav-container";
-    position: fixed;
-    padding: 10px;
-    top: 3vh;
-    right: 0px;
-    width: fit-content;
-    width: -moz-fit-content;
-    z-index: 10;
+  background-color: rgba(34, 240, 163, 1);
+  border-radius: 10px 0px 0px 10px;
+  display: none;
+  box-shadow: 0 2px 2.2px rgba(0, 0, 0, 0.02), 0 6.7px 5.3px rgba(0, 0, 0, 0.04), 0 12.5px 10px rgba(0, 0, 0, 0.08), 0 22.3px 17.9px rgba(0, 0, 0, 0.1);
+  /*  filter: drop-shadow(4px 6px 1px rgba(0, 0, 0, .3));*/
+  grid-area: nav-area;
+  grid-template-areas: "logo""nav-container";
+  position: fixed;
+  padding: 10px;
+  top: 3vh;
+  right: 0px;
+  width: fit-content;
+  width: -moz-fit-content;
+  z-index: 10;
 }
 @media screen and (min-width:500px) {
   .main-nav {
@@ -567,7 +567,6 @@ a:hover {
   background-repeat: no-repeat;
   background-size: cover;
   height: 350px;
-	
   margin: -80px auto 60px;
   position: relative;
   width: 75%;
@@ -895,8 +894,8 @@ h4.title {
   font-weight: 900;
 }
 .btn {
-	margin: 40px auto;
-    width: 100%;
+  margin: 40px auto;
+  width: 100%;
 }
 a.custom-btn, a.back-btn {
   align-self: center;
@@ -931,7 +930,9 @@ a.back-btn {
   .parallax {
     grid-template-columns: 50% 50%;
   }
-  .selfImage {  background-position: center;
+  .selfImage {
+    background-image: url("../images/tanner-1.png");
+    background-position: center;
     height: 100vh;
     margin: auto;
     width: 50vw;
@@ -1092,7 +1093,8 @@ a.back-btn {
   .self-image {
     background-position: 22% 0%;
     height: 100%;
-    margin: 0;width: 100%;
+    margin: 0;
+    width: 100%;
   }
   .project-grid {
     grid-template-columns: repeat(4, 1fr);
